@@ -1,6 +1,6 @@
 # 🔬 VOID VAULT Research & Academic Compendium
 
-> **Smart India Hackathon 2026 | Problem Statement 149 (NTRO)**  
+> **Goa Builds | Problem Statement 149 (NTRO)**  
 > **Repository of Peer-Reviewed Literature, Threat Models & Architectural Proofs**
 
 ---
@@ -24,7 +24,7 @@
 
 ### 2. 🗄️ [Core Forensics & Data Sanitization Bibliography (`../RESEARCH_PAPERS_BIBLIOGRAPHY.md`)](../RESEARCH_PAPERS_BIBLIOGRAPHY.md)
 **Total Literature: 52 Peer-Reviewed Papers across 5 Core Forensic Domains**
-- Researched for the core SIH26149 problem statement:
+- Researched for the core Goa Builds problem statement:
   1. Flash Memory, SSD & NVMe Data Sanitization (NIST SP 800-88 Rev 1, DoD 5220.22-M)
   2. Advanced File Carving & Fragmented Reconstruction (Bifragment Gap Analysis, Graph-Theoretic Carving)
   3. File System Internals, Metadata & Residual Trace Analysis (NTFS MFT, ext4, APFS B-Trees)

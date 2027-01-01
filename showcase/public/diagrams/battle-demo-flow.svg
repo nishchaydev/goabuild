@@ -101,5 +101,5 @@
   <text x="60" y="525" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="11">• Standard DBAN Full Overwrite: <tspan fill="#F87171">58 minutes 20 seconds</tspan></text>
   <text x="60" y="542" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="11">• Void Vault Smart Secure Wipe™: <tspan fill="#34D399" font-weight="700">67 seconds</tspan> (52.2x speedup) with <tspan fill="#38BDF8">0 residual files carved</tspan></text>
 
-  <text x="50" y="595" fill="#64748B" font-family="'Inter', sans-serif" font-size="11">Architecture Source: docs/diagrams/battle-demo-and-internals.md • SIH 2026 Evaluation Ready</text>
+  <text x="50" y="595" fill="#64748B" font-family="'Inter', sans-serif" font-size="11">Architecture Source: docs/diagrams/battle-demo-and-internals.md • Goa Builds Evaluation Ready</text>
 </svg>

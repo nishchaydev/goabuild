@@ -1,11 +1,11 @@
-# VoidVault (PS-26149) — Module Architecture & Documentation Suite
-## Complete Low-Level Documentation for SIH 2026 / NTRO Forensic Suite
+# VoidVault (Goa Builds) — Module Architecture & Documentation Suite
+## Complete Low-Level Documentation for Goa Builds / NTRO Forensic Suite
 
 ---
 
 ## 🏛️ Architecture Overview
 
-VoidVault is engineered as a complete forensic security ecosystem fulfilling **NTRO Problem Statement 26149**:
+VoidVault is engineered as a complete forensic security ecosystem fulfilling **Goa Builds**:
 It provides **military-grade drive sanitization (anti-carving defense)** and **cutting-edge deep data reconstruction (forensic recovery offense)**.
 
 ```mermaid

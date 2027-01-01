@@ -1,4 +1,4 @@
-# 🔬 PS-26149 Deep Research Report: Academic Literature & Performance Optimization
+# 🔬 Goa Builds Deep Research Report: Academic Literature & Performance Optimization
 
 > **Date:** 2026-09-06
 > **Sources:** Google Scholar, IEEE Xplore, ACM Digital Library, USENIX, DFRWS, NIST
@@ -236,7 +236,7 @@ USB 3.0 Flash    | ~30 MB/s        | ~55 MB/s               | 1.8x
 |:---|:---|
 | **Standard** | NIST CFTT (Computer Forensic Tool Testing) |
 | **Key** | Standardized test images with known file placements for validating carving accuracy |
-| **🔧 What we implement** | Build a CI pipeline that runs our tool against NIST CFTT reference images on every commit. This provides court-admissible validation evidence AND a great demo for SIH evaluators. |
+| **🔧 What we implement** | Build a CI pipeline that runs our tool against NIST CFTT reference images on every commit. This provides court-admissible validation evidence AND a great demo for Goa Builds evaluators. |
 
 ### Paper 22: AI-Driven Forensic Triage
 | Field | Details |

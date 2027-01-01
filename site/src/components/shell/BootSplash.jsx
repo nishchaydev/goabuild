@@ -211,7 +211,7 @@ export function BootSplash({ onDone, duration = 2800 }) {
               : 'bootLetterFade 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both'
           }}
         >
-          <span className="text-orange-500">SIH 2026 PS-26149</span>
+          <span className="text-orange-500">Goa Builds</span>
           <span className="mx-2 text-white/20">•</span>
           <span>NTRO DEFENSE SPEC</span>
         </div>

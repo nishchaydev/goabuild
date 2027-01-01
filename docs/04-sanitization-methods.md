@@ -49,4 +49,4 @@ Modern operating systems and BIOS setups frequently "freeze" block storage devic
 When dealing with SATA or NVMe drives housed inside external USB enclosures, the USB-to-SATA/NVMe bridge controllers frequently swallow or block low-level passthrough commands (like `SECURITY ERASE UNIT`). Void Vault attempts SAT (SCSI ATA Translation) passthrough, but when blocked, gracefully alerts the operator and relies on Clear operations rather than Purge.
 
 ---
-Independent SIH 2026 submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.

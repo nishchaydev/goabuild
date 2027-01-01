@@ -1,13 +1,17 @@
-# 🏛️ VOID VAULT (PS-26149) — Documentation & Deliverables Hub
+# 🏛️ VOID VAULT — Goa Builds — Documentation & Deliverables Hub
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SIH_2026-PS_26149-0052CC?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="../assets/brand/goa_builds_logo.png" alt="Goa Builds" width="240" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Program-Goa_Builds-0052CC?style=for-the-badge&logo=target&logoColor=white" />
   <img src="https://img.shields.io/badge/NTRO-National_Technical_Research_Organisation-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
   <img src="https://img.shields.io/badge/Theme-Blockchain_%26_Cybersecurity-6B46C1?style=for-the-badge&logo=lock&logoColor=white" />
 </p>
 
-> **National Technical Research Organisation (NTRO) • Smart India Hackathon 2026**  
-> **Problem Statement ID: SIH26149**  
+> **National Technical Research Organisation (NTRO) • Goa Builds**  
+> **Program: Goa Builds**  
 > **Theme: Blockchain & Cybersecurity | Category: Software**  
 > **Platform: Void Vault | Team: eMitra (ID: 146878)**
 
@@ -30,8 +34,8 @@ This hub organizes all **10 mandated PS deliverables**, low-level kernel bluepri
 | **05** | **Research Report & Optimization** | Synthesis of state-of-the-art forensic research (FAST, IEEE, DFRWS), NVMe controller command flows, and BFG algorithm proofs. | 22.5 KB | [🔬 Read Research Report](./RESEARCH_REPORT.md) |
 | **06** | **52-Paper Research Bibliography** | Curated catalog of 52 peer-reviewed academic papers with DOIs across sanitization, file carving, file systems, and evidence law. | 15.5 KB | [📚 View 52 Papers](./RESEARCH_PAPERS_BIBLIOGRAPHY.md) |
 | **07** | **Competitive Analysis Study** | Detailed head-to-head technical matrix vs Blancco Drive Eraser, BitRaser, Autopsy, PhotoRec, and DBAN. | 12 KB | [⚔️ Read Matrix](./12-competitive-analysis.md) |
-| **08** | **PS Traceability Matrix** | Line-by-line verification proving 100% adherence to all NTRO PS-26149 requirements in source code. | 10 KB | [🎯 Read Matrix](./01-ps-traceability.md) |
-| **09** | **SIH Presentation Guide** | Jury presentation defense script, talking points, FAQ defense, and 60-second live battle demo script. | 17.8 KB | [🎤 Read Guide](./SIH_PRESENTATION_GUIDE.md) |
+| **08** | **PS Traceability Matrix** | Line-by-line verification proving 100% adherence to all Goa Builds requirements in source code. | 10 KB | [🎯 Read Matrix](./01-ps-traceability.md) |
+| **09** | **Goa Builds Presentation Guide** | Jury presentation defense script, talking points, FAQ defense, and 60-second live battle demo script. | 17.8 KB | [🎤 Read Guide](./GOA_BUILDS_PRESENTATION_GUIDE.md) |
 | **10** | **Feasibility & National Roadmap** | Multi-dimensional feasibility, defense economics, TRL-7 maturity, and 3-phase national rollout timeline. | 8 KB | [🗺️ Read Roadmap](./13-feasibility-impact-roadmap.md) |
 | **11** | **Expert Discussion Notes** | Technical mentorship minutes covering NVMe wear-leveling, BSA 2023 §63, and UN SDG alignment. | 6 KB | [🎓 Read Notes](./Expert_Discussion_Notes.md) |
 | **12** | **Faculty Guidance Summary** | Formal faculty appraisal validating systems programming in Rust, legal compliance, and defense impact. | 6 KB | [📑 Read Summary](./Faculty_Guidance_Summary.md) |
@@ -89,7 +93,7 @@ For high-resolution schematics, flowcharts, and pipeline topologies:
 
 Formally compiled documents referenced on Slide 6 of the national presentation deck:
 
-- [📄 Problem Statement Analysis (PDF)](./Problem_Statement_Analysis_PS26149.pdf) • [Markdown View](./Problem_Statement_Analysis_PS26149.md)
+- [📄 Problem Statement Analysis (PDF)](./Problem_Statement_Analysis.pdf) • [Markdown View](./Problem_Statement_Analysis.md)
 - [📝 Team Background & Domain Research (DOCX)](./Team_Background_and_Domain_Research.docx) • [Markdown View](./Team_Background_and_Domain_Research.md)
 - [📄 50+ Research Papers Bibliography (PDF)](./50_Research_Papers_Bibliography.pdf) • [Markdown View](./RESEARCH_PAPERS_BIBLIOGRAPHY.md)
 - [📝 Comparative Study of Existing Tools (DOCX)](./Comparative_Study_of_Existing_Tools.docx) • [Markdown View](./Comparative_Study_of_Existing_Tools.md)
@@ -106,5 +110,5 @@ The repository contains **35 real, tamper-evident cryptographic JSON certificate
 
 ---
 
-*Repository maintained by **Team eMitra** for Smart India Hackathon 2026.*  
-*Main Source Code Repository: [github.com/nishchaydev/Void-Vault](https://github.com/nishchaydev/Void-Vault)*
+*Repository maintained by **Team eMitra** for Goa Builds.*  
+*Main Source Code Repository: [github.com/nishchaydev/goabuild](https://github.com/nishchaydev/goabuild)*

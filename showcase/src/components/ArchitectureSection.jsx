@@ -119,7 +119,7 @@ export default function ArchitectureSection({ onOpenLightbox }) {
               <div className="flex items-center justify-between mb-4">
                 <div>
                   <h4 className="text-sm font-bold text-white">Full System Architecture Diagram</h4>
-                  <p className="text-xs text-slate-400 font-mono">PS-26149 · Rust 2021 + Tauri v2 · Windows x86-64 Win32 FFI</p>
+                  <p className="text-xs text-slate-400 font-mono">Goa Builds · Rust 2021 + Tauri v2 · Windows x86-64 Win32 FFI</p>
                 </div>
                 
                 <div className="flex items-center gap-2">

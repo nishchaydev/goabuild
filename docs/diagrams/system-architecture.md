@@ -1,4 +1,4 @@
-# System Architecture — PS-26149
+# System Architecture — Goa Builds
 
 This document outlines the high-level and detailed architecture of the Void Vault platform, reflecting low-level kernel optimizations (`io_uring`, double-buffering) and forensic techniques (BFD histograms, NVMe Sanitize) from our research.
 

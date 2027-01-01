@@ -368,7 +368,7 @@ pub fn generate_bsa_certificate(
 ╠══════════════════════════════════════════════════════════════════════╣
 ║  PART B — TECHNICAL EXPERT CERTIFICATION                             ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  Tool            : PS-26149 Forensic Suite v{version}                ║
+║  Tool            : Goa Builds Forensic Suite v{version}                ║
 ║  Pre-Op SHA-256  : {pre_hash}   ║
 ║  Post-Op SHA-256 : {post_hash}  ║
 ║  Verification    : {verification:<40}                  ║

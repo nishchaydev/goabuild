@@ -1,8 +1,8 @@
 # 📚 VOID VAULT: Comprehensive Research Bibliography (52 Papers)
 
-> **Supporting Problem Statement SIH26149 (NTRO)**  
+> **Supporting Problem Statement Goa Builds (NTRO)**  
 > **Integrated Secure Data Erasure and Advanced Forensic File Recovery Platform**  
-> **Team eMitra | Smart India Hackathon 2026**
+> **Team eMitra | Goa Builds**
 
 ---
 

@@ -2,7 +2,7 @@
   "name": "void-vault-hub",
   "version": "1.0.0",
   "private": true,
-  "description": "Void Vault — SIH 2026 Project Showcase Landing Page (NTRO PS-26149)",
+  "description": "Void Vault — Goa Builds Project Showcase Landing Page (Goa Builds)",
   "type": "module",
   "scripts": {
     "dev": "vite",

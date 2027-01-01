@@ -20,7 +20,7 @@ export default function TeamProgress() {
             From Research to Working Appliance
           </h2>
           <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-            The systematic evolution of Void Vault from initial NTRO PS-26149 problem analysis to a fully verified, 152-test passing software appliance.
+            The systematic evolution of Void Vault from initial Goa Builds problem analysis to a fully verified, 152-test passing software appliance.
           </p>
         </div>
 

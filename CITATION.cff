@@ -5,9 +5,9 @@ type: software
 authors:
   - name: "Team eMitra"
 date-released: 2026-09-21
-url: "https://github.com/nishchaydev/Void-Vault"
+url: "https://github.com/nishchaydev/goabuild"
 keywords:
-  - sih2026
+  - goabuilds
   - digital-forensics
   - data-sanitization
   - nist-800-88

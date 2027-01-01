@@ -1,4 +1,4 @@
-# Void Vault (PS-26149) — Official User Manual
+# Void Vault (Goa Builds) — Official User Manual
 ## Integrated Secure Data Erasure & Advanced File Recovery Tool for Digital Forensics and Data Sanitization
 
 ---
@@ -10,14 +10,14 @@
   ██╔═══╝ ╚════██║     ██╔═══██╗██╔═══██╗ ██║╚════██║ ╚═══██║
   ██║     ███████║     ╚██████╔╝╚██████╔╝ ██║     ██║ █████╔╝
   ╚═╝     ╚══════╝      ╚═════╝  ╚═════╝  ╚═╝     ╚═╝ ╚════╝ 
-   NTRO Problem Statement 26149 • Blockchain & Cybersecurity Theme
+   Goa Builds • Blockchain & Cybersecurity Theme
 ```
 
 ---
 
 ## 1. Executive Overview & Problem Statement Context
 
-### 1.1 Problem Statement Overview (NTRO PS-26149)
+### 1.1 Problem Statement Overview (Goa Builds)
 In modern cyber defense, military intelligence, law enforcement, and corporate security operations, organizations face two fundamentally conflicting yet mission-critical challenges:
 1. **The Defensive Requirement (Data Sanitization):** Permanently, certifiably destroying sensitive intelligence, classified documents, cryptographic keys, and personally identifiable data (PII) from decommissioned, redeployed, or compromised storage devices such that data cannot be reconstructed by any forensic technology.
 2. **The Offensive Requirement (Forensic Recovery):** Deeply recovering, carving, reconstructing, and analyzing deleted, fragmented, corrupted, or hidden evidence from raw storage media, unallocated clusters, formatted partitions, or damaged filesystems during digital forensics investigations.
@@ -27,7 +27,7 @@ Historically, practitioners have relied on **disparate, single-purpose commercia
 - Incompatible audit formats and unverified chain-of-custody handoffs.
 - Inability to perform **immediate closed-loop validation** (verifying whether an erased drive is truly unrecoverable using forensic carvers).
 
-**Void Vault (PS-26149)** solves this paradigm by providing an **integrated, dual-engine forensic workstation** built in memory-safe Rust, packaged with both a high-throughput Command-Line Interface (CLI) and an intuitive native desktop Graphical User Interface (GUI).
+**Void Vault (Goa Builds)** solves this paradigm by providing an **integrated, dual-engine forensic workstation** built in memory-safe Rust, packaged with both a high-throughput Command-Line Interface (CLI) and an intuitive native desktop Graphical User Interface (GUI).
 
 ```
  ┌────────────────────────────────────────────────────────────────────────────┐
@@ -137,7 +137,7 @@ Void Vault includes an automated installation and packaging script that validate
 1. Open PowerShell with Administrator rights (**Right-click PowerShell $\to$ Run as Administrator**).
 2. Clone or navigate to the repository directory:
    ```powershell
-   cd n:\SIH2026149
+   cd n:\goabuild
    ```
 3. Execute the Windows installer script:
    ```powershell
@@ -169,7 +169,7 @@ The Linux installer supports Debian/Ubuntu (`apt`), RHEL/Fedora (`dnf`), and Arc
 
 1. Open a terminal and navigate to the repository:
    ```bash
-   cd /path/to/SIH2026149
+   cd /path/to/Goa Builds149
    ```
 2. Make the installer executable and run with `sudo`:
    ```bash
@@ -200,11 +200,11 @@ If operating in an air-gapped, headless, or server environment, Void Vault requi
 
 ```bash
 # Windows Standalone Run (from Administrator prompt)
-cd n:\SIH2026149\ps149
+cd n:\goabuild\ps149
 cargo run --release
 
 # Linux Standalone Run
-cd /path/to/SIH2026149/ps149
+cd /path/to/Goa Builds149/ps149
 cargo run --release
 ```
 
@@ -393,7 +393,7 @@ Simply deleting an overwritten file leaves its original filename, creation time,
 When files were deleted previously using standard OS deletion (Shift+Delete), their data clusters remain completely intact on disk. Void Vault’s Free Space Sanitizer creates a dynamic allocation envelope on the mounted drive, streaming sanitization patterns into temporary sparse files until the volume reports `ERROR_DISK_FULL`. This purges all orphaned clusters and stale MFT records without modifying existing, active files.
 
 ### 6.4 Evaluator Utility: "Seed Demo Confidential Files"
-For live demonstrations, SIH evaluators, or forensic training, Void Vault includes a 1-click seeding utility available in the GUI Shredder view and REST API (`POST /api/seed_demo_files`):
+For live demonstrations, Goa Builds evaluators, or forensic training, Void Vault includes a 1-click seeding utility available in the GUI Shredder view and REST API (`POST /api/seed_demo_files`):
 - Automatically populates the target removable drive with realistic dummy classified files:
   - `confidential_financial_audit_2026.xlsx`
   - `top_secret_case_file_149.docx`
@@ -758,7 +758,7 @@ Launch the embedded local REST daemon for integration with the GUI or remote aut
 
 ```
   =============================================================================
-  Void Vault (PS-26149) — Developed for the National Technical Research Organisation
+  Void Vault (Goa Builds) — Developed for the National Technical Research Organisation
   All Rights Reserved • Digital Forensics & Data Sanitization Suite • NTRO 2026
   =============================================================================
 ```

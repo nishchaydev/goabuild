@@ -451,7 +451,7 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
             let total_bytes: u64 = evidence_files.iter().map(|f| f["size"].as_u64().unwrap_or(0)).sum();
             let manifest = serde_json::json!({
                 "manifest_standard": "ISO/IEC 27037:2012 Court-Admissible Digital Forensic Evidence Manifest",
-                "jurisdiction": "Court of Competent Jurisdiction / NTRO PS-26149 Standards",
+                "jurisdiction": "Court of Competent Jurisdiction / Goa Builds Standards",
                 "generator": "ps149 Forensic Carving Engine v1.2.0",
                 "total_evidence_files": evidence_files.len(),
                 "total_bytes": total_bytes,
@@ -747,7 +747,7 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
 
         let demo_files = [
             ("confidential_financial_audit_2026.xlsx", "CONFIDENTIAL AUDIT LEDGER - RESTRICTED ACCESS\nACCOUNT BALANCES: [REDACTED]\nAUTHENTICATION KEY: NTRO-SEC-8821\n"),
-            ("top_secret_case_file_149.docx", "NATIONAL TECHNICAL RESEARCH ORGANISATION\nCASE FILE: PS-26149\nFORENSIC DISK INTEGRITY CLASSIFIED\n"),
+            ("top_secret_case_file_149.docx", "NATIONAL TECHNICAL RESEARCH ORGANISATION\nCASE FILE: Goa Builds\nFORENSIC DISK INTEGRITY CLASSIFIED\n"),
             ("surveillance_target_manifest.pdf", "%PDF-1.4\n1 0 obj\n<< /Title (SURVEILLANCE ASSET MANIFEST) /Security (Classified) >>\nendobj\n%%EOF\n"),
             ("admin_ssh_private_key.pem", "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAACFwAAAAdzc2gtcn\n-----END OPENSSH PRIVATE KEY-----\n"),
             ("tax_records_investigation.csv", "id,entity,tin,amount,status\n1,AlphaCorp,99412,$248000,Flagged\n2,BetaHoldings,88102,$1400000,Investigating\n"),

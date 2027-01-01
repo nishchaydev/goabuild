@@ -38,15 +38,19 @@ export function Hero() {
       {/* Hero Content */}
       <div className="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto w-full">
         
-        {/* SIH Badge */}
+        {/* Goa Builds Badge */}
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="mb-6 inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-1.5 text-xs font-mono text-orange-400 backdrop-blur-md shadow-[0_0_15px_rgba(255,86,0,0.15)]"
+          className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-1.5 text-xs font-mono text-orange-400 backdrop-blur-md shadow-[0_0_15px_rgba(255,86,0,0.15)]"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-          <span>SIH 2026 • PS SIH26149 (NTRO) • Team eMitra (146878)</span>
+          <img
+            src={`${import.meta.env.BASE_URL}brand/goa_builds_logo.png`}
+            alt="Goa Builds"
+            className="h-5 w-auto rounded-sm object-contain"
+          />
+          <span>Goa Builds (NTRO) • Team eMitra (146878)</span>
         </motion.div>
 
         {/* Orbit Brand Emblem */}
@@ -132,7 +136,7 @@ export function Hero() {
           className="max-w-2xl text-sm sm:text-base text-neutral-400 font-light leading-relaxed mt-1"
         >
           Hardware-enforced data sanitization & closed-loop forensic verification.
-          Built for Smart India Hackathon 2026. Complete technical evidence, specifications, and architecture dossiers.
+          Built for Goa Builds. Complete technical evidence, specifications, and architecture dossiers.
         </motion.p>
 
         {/* CTA Buttons (Orbit Pill Design with GlowingEffect) */}

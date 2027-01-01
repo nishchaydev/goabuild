@@ -4,7 +4,7 @@ version: "1.0.0"
 date: "2026-09-26"
 status: "Production Ready"
 ps_clauses: ["all"]
-evidence: ["docs/PERFORMANCE_EVALUATION_REPORT.md", "docs/SIH_PRESENTATION_GUIDE.md"]
+evidence: ["docs/PERFORMANCE_EVALUATION_REPORT.md", "docs/GOA_BUILDS_PRESENTATION_GUIDE.md"]
 ---
 
 # 🚀 Feasibility, Impact & National Deployment Roadmap

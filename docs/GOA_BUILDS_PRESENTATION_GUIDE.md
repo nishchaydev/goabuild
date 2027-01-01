@@ -1,6 +1,6 @@
-# 🛡️ Official SIH 2026 Presentation Guide & Pitch Playbook
+# 🛡️ Official Goa Builds Presentation Guide & Pitch Playbook
 
-**Problem Statement ID:** PS-26149  
+**Problem Statement ID:** Goa Builds  
 **Organization:** National Technical Research Organisation (NTRO)  
 **Title:** Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization  
 **Theme:** Blockchain & Cybersecurity | **Category:** Software  
@@ -36,13 +36,13 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 
 ## 🔥 The 5 Killer USPs (Unfair Advantages)
 
-| # | Feature / Innovation | What Other Teams Do | What Project Chakravyuha (PS-26149) Delivers |
+| # | Feature / Innovation | What Other Teams Do | What Project Chakravyuha (Goa Builds) Delivers |
 |---|----------------------|--------------------|----------------------------------------------|
-| **1** | **Bifragment Gap Carving (BGC)** | Simple magic byte header/footer matching | Reassembles split files separated by arbitrary cluster gaps in unallocated space with statistical confidence scoring (0.4–0.75). Reference: [`fragment.rs`](file:///n:/SIH2026149/ps149/src/carver/fragment.rs). |
-| **2** | **NVMe/SSD Hardware Controller Purge** | Basic zero-fill overwrites (useless on SSDs) | Direct Win32 `IOCTL_STORAGE_MANAGE_DATA_SET_ATTRIBUTES` + `DEVICE_DSM_ACTION_TRIM` commanding SSD controller firmware to clear wear-leveling pools. Reference: [`hardware_purge.rs`](file:///n:/SIH2026149/ps149/src/sanitize/hardware_purge.rs). |
-| **3** | **Automated 60-Second Live Battle Demo** | Static PPT slides or mock videos | Built-in CLI Option 7 executing a live end-to-end battle: Seeds intel files $\to$ OS deletes $\to$ Carver recovers 100% $\to$ Smart Wipe purges $\to$ Carver finds 0% $\to$ Generates BSA 2023 certificate. Reference: [`demo/mod.rs`](file:///n:/SIH2026149/ps149/src/demo/mod.rs). |
-| **4** | **NTFS Alternate Data Stream (ADS) Neutralization** | Standard file delete / shred | Discovers and destroys hidden `:Stream` bifurcations using `FindFirstStreamW` and `FindNextStreamW` APIs before multi-pass overwriting. Reference: [`streams.rs`](file:///n:/SIH2026149/ps149/src/file_eraser/streams.rs). |
-| **5** | **BSA 2023 Section 63 Cryptographic Ledger** | Outdated citations to Indian Evidence Act 65B | Implements local SHA-256 Merkle hash chain (`prev_hash`) generating tamper-evident court certificates under India's new criminal law code. Reference: [`blockchain.rs`](file:///n:/SIH2026149/ps149/src/report/blockchain.rs). |
+| **1** | **Bifragment Gap Carving (BGC)** | Simple magic byte header/footer matching | Reassembles split files separated by arbitrary cluster gaps in unallocated space with statistical confidence scoring (0.4–0.75). Reference: [`fragment.rs`](file:///n:/goabuild/ps149/src/carver/fragment.rs). |
+| **2** | **NVMe/SSD Hardware Controller Purge** | Basic zero-fill overwrites (useless on SSDs) | Direct Win32 `IOCTL_STORAGE_MANAGE_DATA_SET_ATTRIBUTES` + `DEVICE_DSM_ACTION_TRIM` commanding SSD controller firmware to clear wear-leveling pools. Reference: [`hardware_purge.rs`](file:///n:/goabuild/ps149/src/sanitize/hardware_purge.rs). |
+| **3** | **Automated 60-Second Live Battle Demo** | Static PPT slides or mock videos | Built-in CLI Option 7 executing a live end-to-end battle: Seeds intel files $\to$ OS deletes $\to$ Carver recovers 100% $\to$ Smart Wipe purges $\to$ Carver finds 0% $\to$ Generates BSA 2023 certificate. Reference: [`demo/mod.rs`](file:///n:/goabuild/ps149/src/demo/mod.rs). |
+| **4** | **NTFS Alternate Data Stream (ADS) Neutralization** | Standard file delete / shred | Discovers and destroys hidden `:Stream` bifurcations using `FindFirstStreamW` and `FindNextStreamW` APIs before multi-pass overwriting. Reference: [`streams.rs`](file:///n:/goabuild/ps149/src/file_eraser/streams.rs). |
+| **5** | **BSA 2023 Section 63 Cryptographic Ledger** | Outdated citations to Indian Evidence Act 65B | Implements local SHA-256 Merkle hash chain (`prev_hash`) generating tamper-evident court certificates under India's new criminal law code. Reference: [`blockchain.rs`](file:///n:/goabuild/ps149/src/report/blockchain.rs). |
 
 ---
 
@@ -55,7 +55,7 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 
 ### SLIDE 1 — TITLE & TEAM IDENTITY
 
-- **Slide Header:** PS-26149: Integrated Secure Data Erasure & Advanced Forensic Recovery Tool
+- **Slide Header:** Goa Builds: Integrated Secure Data Erasure & Advanced Forensic Recovery Tool
 - **Sub-Title:** *Enterprise Data Sanitization, Deep File Carving & Section 63 BSA 2023 Evidentiary Ledger*
 - **Organization:** National Technical Research Organisation (NTRO)
 - **Theme:** Blockchain & Cybersecurity | **Category:** Software
@@ -74,7 +74,7 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 ### SLIDE 2 — PROPOSED SOLUTION & NOVELTY
 
 - **Slide Header:** The Closed-Loop Ecosystem: Defense, Offense & Cryptographic Proof
-- **Visual Diagram:** Insert [closed-loop-flow.md](file:///n:/SIH2026149/docs/diagrams/closed-loop-flow.md) (Erase $\to$ Carve $\to$ Certify loop)
+- **Visual Diagram:** Insert [closed-loop-flow.md](file:///n:/goabuild/docs/diagrams/closed-loop-flow.md) (Erase $\to$ Carve $\to$ Certify loop)
 
 #### 3-Pillar Architecture:
 - **1. The Defense (Sanitization):** 17 Global Standards (NIST SP 800-88, DoD 5220.22-M, Gutmann 35-pass), Hardware TRIM Purge, 4-phase file shredder, dynamic unallocated free-space envelope.
@@ -91,7 +91,7 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 ### SLIDE 3 — TECHNICAL APPROACH & ARCHITECTURE
 
 - **Slide Header:** Engineered in Pure Rust: Low-Level Win32 Direct I/O Pipeline
-- **Visual Diagrams:** Insert [system-architecture.md](file:///n:/SIH2026149/docs/diagrams/system-architecture.md) and [shredder-pipeline.md](file:///n:/SIH2026149/docs/diagrams/shredder-pipeline.md)
+- **Visual Diagrams:** Insert [system-architecture.md](file:///n:/goabuild/docs/diagrams/system-architecture.md) and [shredder-pipeline.md](file:///n:/goabuild/docs/diagrams/shredder-pipeline.md)
 
 #### Technical Implementation Details:
 - **Language & Runtime:** Pure Rust 2021 — zero memory safety vulnerabilities, deterministic C-speed, zero runtime garbage collection stalls.
@@ -170,7 +170,7 @@ elsewhere in this project's docs (see `REMAINING_WORK.md`).
 | **Automated Test Suite** | **Passing†** | Unit/integration coverage of core cryptographic and carving logic |
 
 † Run `cargo test` live and cite whatever count it reports — project docs currently disagree
-(30/30 here, 152/152 in `docs/VALIDATION_AND_TESTING.md`, 78/78 in `SIH_PPT_Content.md`), and
+(30/30 here, 152/152 in `docs/VALIDATION_AND_TESTING.md`, 78/78 in `GOA_BUILDS_PPT_Content.md`), and
 no code-coverage tool (e.g. `tarpaulin`/`grcov`) has been run against this repo, so "100%
 code coverage" was not a real measurement either.
 
@@ -202,4 +202,4 @@ code coverage" was not a real measurement either.
 - [x] Section 63 BSA 2023 correctly referenced (no references to obsolete IEA 65B).
 - [x] No continuous paragraphs on slides — bullet points and comparison matrices only.
 - [x] Live Battle Demonstration engine tested and functional (`cargo run --release` $\to$ Option 7).
-- [x] Slide 7 ("Important Instructions") deleted before final PDF upload on the SIH portal.
+- [x] Slide 7 ("Important Instructions") deleted before final PDF upload on the Goa Builds portal.

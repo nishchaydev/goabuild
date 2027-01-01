@@ -2,7 +2,7 @@ import React from 'react';
 import { FileText, ExternalLink, Github, ArrowUpRight, BookOpen } from 'lucide-react';
 import { GlowingEffect } from './ui/glowing-effect';
 
-const GITHUB_DOCS_BASE = "https://github.com/nishchaydev/Void-Vault/blob/main/docs";
+const GITHUB_DOCS_BASE = "https://github.com/nishchaydev/goabuild/blob/main/docs";
 
 export const documentsList = [
   {
@@ -17,7 +17,7 @@ export const documentsList = [
     file: "01-ps-traceability.md",
     num: "01",
     title: "PS Traceability Matrix",
-    desc: "Full requirement-to-feature mapping for NTRO PS-26149.",
+    desc: "Full requirement-to-feature mapping for Goa Builds.",
     category: "Compliance",
     version: "v1.0"
   },
@@ -129,7 +129,7 @@ export const documentsList = [
     file: "15-evaluator-faq.md",
     num: "15",
     title: "Evaluator Technical FAQ",
-    desc: "15 direct answers for SIH judges and defense evaluators.",
+    desc: "15 direct answers for Goa Builds judges and defense evaluators.",
     category: "FAQ",
     version: "v1.0"
   },

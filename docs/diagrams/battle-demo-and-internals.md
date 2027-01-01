@@ -1,4 +1,4 @@
-# Live Battle Demo Flow — PS-26149
+# Live Battle Demo Flow — Goa Builds
 
 > Option 7 in the CLI — automated 60-second evaluator demonstration.
 

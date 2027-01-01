@@ -1,6 +1,6 @@
 slugs:
   hub:
-    destination: "https://github.com/nishchaydev/Void-Vault"
+    destination: "https://github.com/nishchaydev/goabuild"
     description: "Repository root"
   demo:
     destination: "#demo"
@@ -33,5 +33,5 @@ slugs:
     destination: "/docs/11-standards-alignment.md"
     description: "Standards alignment"
   pack:
-    destination: "https://github.com/nishchaydev/Void-Vault/releases/latest"
+    destination: "https://github.com/nishchaydev/goabuild/releases/latest"
     description: "Evaluator pack (offline ZIP)"

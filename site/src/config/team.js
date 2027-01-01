@@ -1,13 +1,13 @@
 /**
- * Team eMitra — Smart India Hackathon 2026
- * Problem Statement: PS-26149 / NTRO
+ * Team eMitra — Goa Builds
+ * Program: Goa Builds / NTRO
  * Team ID: 146878
  */
 
 export const teamConfig = {
   teamName: "Team eMitra",
   teamId: "146878",
-  hackathonId: "PS-26149",
+  hackathonId: "Goa Builds",
   organization: "National Technical Research Organisation (NTRO)",
   theme: "Blockchain & Cybersecurity",
   members: [
@@ -34,7 +34,7 @@ export const teamConfig = {
       role: "Systems & Engine Developer",
       coreResponsibility: "High-throughput Direct DMA Overwriting Engine, Multi-threaded Sector Generators, and I/O Performance Tuning",
       skills: ["Rust", "Low-Level I/O", "Memory Management", "Concurrency", "Hardware Benchmarking"],
-      github: "https://github.com/nishchaydev/Void-Vault",
+      github: "https://github.com/nishchaydev/goabuild",
       linkedin: "#",
       tag: "Systems Engine"
     },
@@ -43,7 +43,7 @@ export const teamConfig = {
       role: "UI/UX & Frontend Lead",
       coreResponsibility: "High-Performance Forensic Dashboard, Operator Cognitive Load Prevention & Orbit Design System Architecture",
       skills: ["React 19", "Tailwind CSS v4", "Framer Motion", "UI/UX Design", "Accessibility", "Design Systems"],
-      github: "https://github.com/nishchaydev/Void-Vault",
+      github: "https://github.com/nishchaydev/goabuild",
       linkedin: "#",
       tag: "UI/UX Lead"
     },
@@ -52,7 +52,7 @@ export const teamConfig = {
       role: "QA Automation & Test Harness Engineer",
       coreResponsibility: "Part C Evidence Harness, 152/152 Automated Test Suite, Fault-Injection Testing & NIST CFTT Alignment",
       skills: ["Python", "Automated Testing", "NIST CFTT", "Fault Injection", "CI/CD Workflows", "Verification"],
-      github: "https://github.com/nishchaydev/Void-Vault",
+      github: "https://github.com/nishchaydev/goabuild",
       linkedin: "#",
       tag: "QA & Verification"
     },
@@ -61,7 +61,7 @@ export const teamConfig = {
       role: "Compliance & Cryptographic Verification Engineer",
       coreResponsibility: "Append-only SHA-256 Hash Chaining, Session Merkle Root derivation, Ed25519 Signatures & BSA 2023 Sec 63 Compliance",
       skills: ["SHA-256 Chaining", "Merkle Trees", "Ed25519", "BSA 2023 Sec 63", "ISO/IEC 27037", "Legal Tech"],
-      github: "https://github.com/nishchaydev/Void-Vault",
+      github: "https://github.com/nishchaydev/goabuild",
       linkedin: "#",
       tag: "Crypto & Compliance"
     }

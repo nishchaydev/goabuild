@@ -17,7 +17,7 @@ pub fn print_banner() {
     println!(
         "  {}  {:<44}  {}",
         "║".bright_cyan(),
-        format!("[*]  PS-26149  Secure Drive Eraser")
+        format!("[*]  Goa Builds  Secure Drive Eraser")
             .bold()
             .bright_white(),
         "║".bright_cyan()

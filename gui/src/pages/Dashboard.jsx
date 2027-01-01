@@ -45,7 +45,7 @@ export default function Dashboard() {
                 Void Vault
               </span>
               <span className="text-xs text-[#7b7b78]">•</span>
-              <span className="text-xs text-neutral-600 font-medium">NTRO PS-26149</span>
+              <span className="text-xs text-neutral-600 font-medium">Goa Builds</span>
               <span className="text-xs text-[#7b7b78]">•</span>
               <span className="text-xs text-emerald-700 font-medium">Dual-Engine Forensic Workstation</span>
             </div>

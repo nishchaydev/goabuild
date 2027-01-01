@@ -1,12 +1,12 @@
 # syntax=docker/dockerfile:1
 # ==============================================================================
-# PS-26149: Integrated Secure Data Erasure & Advanced File Recovery Tool
-# SIH 2026 - NTRO (National Technical Research Organisation)
+# Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
+# Goa Builds - NTRO (National Technical Research Organisation)
 # ==============================================================================
 
 FROM rust:1.80-slim-bookworm AS base
 
-LABEL maintainer="PS-26149 Team - SIH 2026"
+LABEL maintainer="Goa Builds Team - Goa Builds"
 LABEL description="Secure Data Erasure & Digital Forensics Tool"
 
 WORKDIR /app

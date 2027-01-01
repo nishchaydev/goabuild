@@ -98,7 +98,7 @@ impl SanitizeMethod {
             Self::NavsoP523926 => "NAVSO P-5239-26 (USN)",
             Self::Random1Pass => "Academic Consensus",
             Self::GostR50739 => "GOST R 50739-95 (Russia)",
-            Self::SmartSecure => "PS-26149 Innovation (Zone-Based)",
+            Self::SmartSecure => "Goa Builds Innovation (Zone-Based)",
         }
     }
 

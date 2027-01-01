@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const rootDir = 'n:\\Void-Vault';
+const rootDir = 'n:\\goabuild';
 
 function write(file, content) {
     fs.writeFileSync(path.join(rootDir, file), content.trim() + '\\n', 'utf8');
@@ -63,7 +63,7 @@ write('data/ps-traceability.yml',
 write('data/links.yml', 
 \`slugs:
   hub:
-    destination: "https://github.com/nishchaydev/Void-Vault"
+    destination: "https://github.com/nishchaydev/goabuild"
     description: "Repository root"
   demo:
     destination: "#demo"
@@ -96,7 +96,7 @@ write('data/links.yml',
     destination: "/docs/11-standards-alignment.md"
     description: "Standards alignment"
   pack:
-    destination: "https://github.com/nishchaydev/Void-Vault/releases/latest"
+    destination: "https://github.com/nishchaydev/goabuild/releases/latest"
     description: "Evaluator pack (offline ZIP)"
 \`);
 
@@ -112,9 +112,9 @@ evidence: \${evidence}
 ---\`;
 }
 
-write('docs/_ps/ps-26149-official.md', header('PS 26149 Official Text') + \`
+write('docs/_ps/goa-builds-official.md', header('Goa Builds Official Text') + \`
 Official PS text pending team submission. Retrieval date: pending.
-PS ID: SIH26149
+Program: Goa Builds
 Organization: National Technical Research Organisation (NTRO)
 Theme: Blockchain & Cybersecurity
 Category: Software

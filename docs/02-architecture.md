@@ -78,4 +78,4 @@ The entire platform is distributed as a single, statically linked binary. It is 
 *(Note: Reference the Mermaid diagrams located in `diagrams/src/` for exact visual representations of these architectural boundaries.)*
 
 ---
-Independent SIH 2026 submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.

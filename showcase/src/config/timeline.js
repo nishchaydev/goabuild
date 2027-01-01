@@ -1,6 +1,6 @@
 /**
  * 11 — TEAM WORK PROGRESS: From research to prototype
- * Milestone progression showing the transition from initial forensic problem research to SIH 2026.
+ * Milestone progression showing the transition from initial forensic problem research to Goa Builds.
  */
 
 export const timelineStages = [
@@ -9,7 +9,7 @@ export const timelineStages = [
     phase: "Problem Research",
     date: "July 2026",
     status: "Completed",
-    title: "NTRO PS-26149 Triage Analysis",
+    title: "Goa Builds Triage Analysis",
     description: "Evaluated government and defense forensic bottlenecks: tool fragmentation (DBAN vs Autopsy), flash memory wear-leveling remanence, and Indian Evidence Act 65B obsolescence.",
     deliverables: "Problem definition document, threat model, and requirement matrix."
   },
@@ -69,7 +69,7 @@ export const timelineStages = [
   },
   {
     step: "08",
-    phase: "SIH 2026 Grand Finale",
+    phase: "Goa Builds Grand Finale",
     date: "Present",
     status: "Active",
     title: "National Showcase for NTRO",

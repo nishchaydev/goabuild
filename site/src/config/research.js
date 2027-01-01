@@ -1,7 +1,7 @@
 /**
  * 09 — COMPREHENSIVE RESEARCH ARCHIVE & BIBLIOGRAPHY
  * 52 Peer-Reviewed Academic Papers + 24 Deep Research Dossiers (800+ Surveyed Works)
- * Supporting Problem Statement PS-26149 (NTRO)
+ * Supporting Problem Statement Goa Builds (NTRO)
  */
 
 export const researchConfig = {

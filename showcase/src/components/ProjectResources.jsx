@@ -100,13 +100,13 @@ export default function ProjectResources() {
             </div>
 
             <a
-              href="https://github.com/nishchaydev/sih2026"
+              href="https://github.com/nishchaydev/goabuild"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 text-xs font-mono transition-colors whitespace-nowrap self-start sm:self-auto"
             >
               <Github className="w-4 h-4" />
-              <span>Open github.com/nishchaydev/sih2026</span>
+              <span>Open github.com/nishchaydev/goabuild</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>

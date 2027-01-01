@@ -15,7 +15,7 @@
 
         <!-- title block -->
         <text x="40" y="30" font-family="Archivo, sans-serif" font-size="20" font-weight="700" fill="currentColor">Void Vault — System Architecture</text>
-        <text x="40" y="52" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="currentColor" opacity="0.65">PS-26149 · Rust 2021 + Tauri v2 · Windows x86-64 · windows-rs 0.61 Win32 FFI</text>
+        <text x="40" y="52" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="currentColor" opacity="0.65">Goa Builds · Rust 2021 + Tauri v2 · Windows x86-64 · windows-rs 0.61 Win32 FFI</text>
 
         <!-- ============ COLUMN 1 — INPUTS ============ -->
         <text x="40" y="70" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="0.1em" fill="currentColor" opacity="0.55">ENTRY POINTS &amp; SOURCES</text>

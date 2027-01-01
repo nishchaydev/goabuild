@@ -14,7 +14,7 @@ Digital forensics and IT asset disposition (ITAD) have historically been fragmen
 1. **Commercial Data Sanitization Utilities** (e.g., Blancco Drive Eraser, BitRaser, DBAN): Focus solely on overwriting sectors, charge expensive per-drive licensing royalties, rely on online license check-ins, and provide zero data recovery verification.
 2. **Open-Source & Commercial Digital Forensics Suites** (e.g., Autopsy, PhotoRec, EnCase, FTK): Focus exclusively on carving deleted artifacts, run slow single-threaded pipelines, consume gigabytes of RAM, and provide zero sanitization capabilities.
 
-**Void Vault (PS-26149)** eliminates this operational divide. Built natively in 100% memory-safe Rust, it unites **defense-grade media sanitization (17 standards, NVMe Sanitize, OPAL SED)** and **forensic-grade file carving (20+ signatures, Bifragment Gap Carving, MFT/FAT reconstruction)** in a single air-gapped, zero-royalty binary.
+**Void Vault (Goa Builds)** eliminates this operational divide. Built natively in 100% memory-safe Rust, it unites **defense-grade media sanitization (17 standards, NVMe Sanitize, OPAL SED)** and **forensic-grade file carving (20+ signatures, Bifragment Gap Carving, MFT/FAT reconstruction)** in a single air-gapped, zero-royalty binary.
 
 ---
 

@@ -27,7 +27,7 @@
     },
     "build_tag": {
       "type": "string",
-      "description": "Git build of record tag (e.g., v1.0-sih-r2)."
+      "description": "Git build of record tag (e.g., v1.0-goabuilds-r2)."
     },
     "protocol_commit": {
       "type": "string",

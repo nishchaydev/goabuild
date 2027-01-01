@@ -6,8 +6,7 @@ build_of_record:
 
 project:
   name: "Void Vault"
-  ps_id: "SIH26149"
-  portal_id: 26149
+  program: "Goa Builds"
   organization: "National Technical Research Organisation (NTRO)"
   theme: "Blockchain & Cybersecurity"
   team_name: "eMitra"

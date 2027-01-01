@@ -231,7 +231,7 @@ export default function ErasurePage() {
         <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="text-xs font-semibold uppercase px-2 py-0.5 rounded bg-orange-100 text-orange-900 tracking-wider">
-              NTRO PS-26149 Module 1
+              Goa Builds Module 1
             </span>
             <span className="text-xs text-[#7b7b78]">•</span>
             <span className="text-xs text-[#7b7b78]">Drive-Level Sanitization</span>

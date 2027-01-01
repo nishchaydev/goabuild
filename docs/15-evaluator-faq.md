@@ -60,4 +60,4 @@ The proposed roadmap targets STQC evaluation at 3–9 months, a CERT-In-empanell
 
 ---
 
-> Independent SIH 2026 submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+> Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.

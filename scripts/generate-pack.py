@@ -37,7 +37,7 @@ with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
     
     manifest_lines.append("")
     manifest_lines.append("All specifications are aligned with NIST SP 800-88 Rev. 2 & BSA 2023 Sec 63.")
-    manifest_lines.append("Repository: https://github.com/nishchaydev/Void-Vault")
+    manifest_lines.append("Repository: https://github.com/nishchaydev/goabuild")
     zf.writestr("MANIFEST.txt", "\n".join(manifest_lines))
 
 # Compute SHA-256

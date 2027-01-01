@@ -45,7 +45,7 @@ const LINKS = [
     id: 'ps-matrix', 
     icon: CheckCircle2, 
     title: 'PS Traceability Matrix', 
-    desc: 'Every clause of NTRO PS SIH26149 mapped to features and verification artifacts', 
+    desc: 'Every clause of Goa Builds mapped to features and verification artifacts', 
     badge: '100% PS Coverage',
     route: 'ps-matrix'
   },

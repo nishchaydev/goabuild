@@ -6,7 +6,7 @@ const PAGE_NAMES = {
   demo: 'Demo Video & Walkthrough',
   screens: 'GUI Screenshots & Visual Flows',
   evidence: 'Validation Evidence & Part C Test Harness',
-  'ps-matrix': 'PS SIH26149 Traceability Matrix',
+  'ps-matrix': 'Goa Builds Traceability Matrix',
   docs: 'Complete Technical Documentation Dossier',
   standards: 'Sanitization Standards & Alignment',
   team: 'Team eMitra (Team ID 146878)',
@@ -83,7 +83,7 @@ export default function PageShell({ title, subtitle, children, currentKey }) {
         </button>
 
         <span className="text-neutral-500 hidden sm:inline">
-          NTRO PS SIH26149 • Team eMitra
+          Goa Builds • Team eMitra
         </span>
       </div>
     </div>

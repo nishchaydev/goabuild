@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nishchaydev.github.io/Void-Vault/schemas/audit-entry.schema.json",
+  "$id": "https://nishchaydev.github.io/goabuild/schemas/audit-entry.schema.json",
   "title": "Void Vault Audit Ledger Entry",
   "description": "A single entry in the tamper-evident audit hash chain.",
   "type": "object",

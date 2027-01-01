@@ -2,7 +2,7 @@ import React from 'react';
 import { CheckCircle2, ExternalLink, ShieldCheck, FileText, ArrowUpRight } from 'lucide-react';
 import { GlowingEffect } from './ui/glowing-effect';
 
-const GITHUB_BASE = "https://github.com/nishchaydev/Void-Vault/blob/main";
+const GITHUB_BASE = "https://github.com/nishchaydev/goabuild/blob/main";
 
 const PS_CLAUSES = [
   {
@@ -96,10 +96,10 @@ export function PSMatrixSection() {
           02 — NTRO REQUIREMENTS COMPLIANCE
         </span>
         <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 mb-4 tracking-tight">
-          PS SIH26149 Traceability Matrix
+          Goa Builds Traceability Matrix
         </h2>
         <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-          Full 100% compliance mapping of every clause in National Technical Research Organisation (NTRO) Problem Statement PS-26149 to implementation modules, test evidence, and verification documentation.
+          Full 100% compliance mapping of every clause in National Technical Research Organisation (NTRO) Problem Statement Goa Builds to implementation modules, test evidence, and verification documentation.
         </p>
       </div>
 

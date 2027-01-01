@@ -1,5 +1,5 @@
 /**
- * Void Vault — SIH 2026 Showcase Site Configuration
+ * Void Vault — Goa Builds Showcase Site Configuration
  * Centralized configuration for all external URLs, prototype endpoints, and project metadata.
  * Update links, videos, and repo details here without modifying component code.
  */
@@ -12,9 +12,9 @@ export const siteConfig = {
   
   // Hackathon Details
   hackathon: {
-    name: "Smart India Hackathon 2026",
-    edition: "SIH 2026",
-    problemId: "PS-26149",
+    name: "Goa Builds",
+    edition: "Goa Builds",
+    problemId: "Goa Builds",
     organization: "National Technical Research Organisation (NTRO)",
     theme: "Blockchain & Cybersecurity",
     category: "Software",
@@ -25,10 +25,10 @@ export const siteConfig = {
   // Primary External / Internal Links (Configurable)
   links: {
     // Repository
-    github: "https://github.com/nishchaydev/sih2026",
+    github: "https://github.com/nishchaydev/goabuild",
     
     // Live Prototype / Web Assembly demo / Localhost Tauri daemon
-    prototypeLiveUrl: "https://github.com/nishchaydev/sih2026/releases", // Team release or live web preview
+    prototypeLiveUrl: "https://github.com/nishchaydev/goabuild/releases", // Team release or live web preview
     prototypeLocalApi: "http://127.0.0.1:5001",
     
     // Video Demo URL (Configurable: e.g. YouTube, Loom, or local MP4)
@@ -36,13 +36,13 @@ export const siteConfig = {
     demoVideoEmbed: "", // Leave empty if using direct thumbnail modal
     
     // Documentation & Reports
-    documentationPortal: "https://github.com/nishchaydev/sih2026/tree/main/docs",
-    technicalSpec: "https://github.com/nishchaydev/sih2026/blob/main/docs/TECHNICAL_SPECIFICATION.md",
-    userManual: "https://github.com/nishchaydev/sih2026/blob/main/docs/USER_MANUAL.md",
-    researchReport: "https://github.com/nishchaydev/sih2026/blob/main/docs/RESEARCH_REPORT.md",
-    bibliography: "https://github.com/nishchaydev/sih2026/blob/main/docs/RESEARCH_PAPERS_BIBLIOGRAPHY.md",
-    validationReport: "https://github.com/nishchaydev/sih2026/blob/main/docs/VALIDATION_AND_TESTING.md",
-    performanceReport: "https://github.com/nishchaydev/sih2026/blob/main/docs/PERFORMANCE_EVALUATION_REPORT.md",
+    documentationPortal: "https://github.com/nishchaydev/goabuild/tree/main/docs",
+    technicalSpec: "https://github.com/nishchaydev/goabuild/blob/main/docs/TECHNICAL_SPECIFICATION.md",
+    userManual: "https://github.com/nishchaydev/goabuild/blob/main/docs/USER_MANUAL.md",
+    researchReport: "https://github.com/nishchaydev/goabuild/blob/main/docs/RESEARCH_REPORT.md",
+    bibliography: "https://github.com/nishchaydev/goabuild/blob/main/docs/RESEARCH_PAPERS_BIBLIOGRAPHY.md",
+    validationReport: "https://github.com/nishchaydev/goabuild/blob/main/docs/VALIDATION_AND_TESTING.md",
+    performanceReport: "https://github.com/nishchaydev/goabuild/blob/main/docs/PERFORMANCE_EVALUATION_REPORT.md",
     architectureSvg: "/voidvault-architecture.svg",
     slidesPdf: "/eMitra PPT 149 final.pdf",
   },

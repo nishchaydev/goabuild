@@ -121,7 +121,7 @@ export default function LiveDemo() {
                 </a>
 
                 <a
-                  href="https://github.com/nishchaydev/sih2026"
+                  href="https://github.com/nishchaydev/goabuild"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-cyan-500/20 text-cyan-300 hover:bg-cyan-500/30 border border-cyan-500/40 transition-colors"

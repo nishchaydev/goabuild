@@ -226,7 +226,7 @@ export default function ShredderPage() {
         <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="text-xs font-semibold uppercase px-2 py-0.5 rounded bg-amber-100 text-amber-900 tracking-wider">
-              NTRO PS-26149 Module 2
+              Goa Builds Module 2
             </span>
             <span className="text-xs text-[#7b7b78]">•</span>
             <span className="text-xs text-[#7b7b78]">Selective Data Sanitization</span>
@@ -755,7 +755,7 @@ export default function ShredderPage() {
               </div>
               <div>
                 <h3 className="text-lg font-medium text-[#111111]">Confirm Forensic Shred</h3>
-                <p className="text-xs text-[#7b7b78]">NTRO PS-26149 Sanitization Protocol</p>
+                <p className="text-xs text-[#7b7b78]">Goa Builds Sanitization Protocol</p>
               </div>
             </div>
 

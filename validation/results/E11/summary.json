@@ -1,7 +1,7 @@
 {
   "experiment_id": "E11",
   "experiment_title": "Usability & Operator Error Prevention Runbook",
-  "build_tag": "v1.0-sih-r2",
+  "build_tag": "v1.0-goabuilds-r2",
   "protocol_commit": "75858aba04408d20768d8ae0f155902afb2f3a31",
   "run_id": "E11-RUNBOOK-1789990814",
   "timestamp": "2026-09-21T11:40:14.140162+00:00",

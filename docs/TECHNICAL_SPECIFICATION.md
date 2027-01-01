@@ -1,4 +1,4 @@
-# Void Vault (PS-26149) — Technical Specification
+# Void Vault (Goa Builds) — Technical Specification
 ## System Architecture & Low-Level Engineering Specification
 
 ---
@@ -10,7 +10,7 @@
      ██║   ██╔══╝  ██║     ██╔══██║██║╚██╗██║██║██║     ██╔══██║██║     
      ██║   ███████╗╚██████╗██║  ██║██║ ╚████║██║╚██████╗██║  ██║███████╗
      ╚═╝   ╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝
-   NTRO Problem Statement 26149 • Integrated Sanitization & Deep Recovery
+   Goa Builds • Integrated Sanitization & Deep Recovery
 ```
 
 ---
@@ -659,7 +659,7 @@ Void Vault provides a centralized hardware/OS write-protection policy switch:
 
 ```
   =============================================================================
-  Void Vault Technical Specification • Developed for NTRO Problem Statement 26149
+  Void Vault Technical Specification • Developed for Goa Builds
   National Technical Research Organisation • 2026
   =============================================================================
 ```

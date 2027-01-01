@@ -48,16 +48,20 @@ export default function Hero() {
 
       {/* Centered Hero Content */}
       <div className="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto select-none mt-2">
-        {/* SIH 2026 Problem Statement Pill Badge */}
+        {/* Goa Builds Problem Statement Pill Badge */}
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/10 hover:border-white/20 transition-colors backdrop-blur-md mb-6"
+          className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/10 hover:border-white/20 transition-colors backdrop-blur-md mb-6"
         >
-          <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
+          <img
+            src="/goa_builds_logo.png"
+            alt="Goa Builds"
+            className="h-5 w-auto rounded-sm object-contain"
+          />
           <span className="text-[11px] sm:text-xs font-mono tracking-wider text-neutral-300 font-medium uppercase">
-            SIH 2026 • PS-26149 (NTRO)
+            Goa Builds (NTRO)
           </span>
           <span className="text-neutral-600 hidden sm:inline">•</span>
           <span className="text-[11px] sm:text-xs text-neutral-400 hidden sm:inline">
@@ -183,7 +187,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="https://github.com/nishchaydev/sih2026"
+            href="https://github.com/nishchaydev/goabuild"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2.5 sm:px-7 sm:py-3 bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white text-[13px] sm:text-[14px] font-medium rounded-full border border-white/10 hover:border-white/20 transition-all duration-300 active:scale-98 backdrop-blur-sm relative group overflow-hidden inline-flex items-center gap-1.5"

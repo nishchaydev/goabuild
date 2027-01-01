@@ -66,7 +66,7 @@ export default function JudgeQuickAccess() {
           </div>
 
           <div className="mt-3 pt-2.5 border-t border-white/[0.08] text-[10px] font-mono text-neutral-400 text-center">
-            QR Quick Access • PS-26149 (NTRO)
+            QR Quick Access • Goa Builds (NTRO)
           </div>
         </div>
       )}

@@ -1,4 +1,4 @@
-# PS-26149 Setup Script
+# Goa Builds Setup Script
 # Run this in PowerShell as Administrator
 
 param(
@@ -10,7 +10,7 @@ $ErrorActionPreference = "Stop"
 
 Write-Host ""
 Write-Host "  ╔════════════════════════════════════════════╗" -ForegroundColor Cyan
-Write-Host "  ║  PS-26149 Secure Drive Eraser — Setup      ║" -ForegroundColor Cyan
+Write-Host "  ║  Goa Builds Secure Drive Eraser — Setup      ║" -ForegroundColor Cyan
 Write-Host "  ╚════════════════════════════════════════════╝" -ForegroundColor Cyan
 Write-Host ""
 
@@ -78,7 +78,7 @@ if (-not $env:GROQ_API_KEY) {
 # Run
 if ($Run -or (-not $BuildOnly)) {
     Write-Host ""
-    Write-Host "  [>] Launching PS-26149..." -ForegroundColor Cyan
+    Write-Host "  [>] Launching Goa Builds..." -ForegroundColor Cyan
     Write-Host ""
     & $exePath
 }

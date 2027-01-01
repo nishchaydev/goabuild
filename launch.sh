@@ -12,7 +12,7 @@ cd "$SCRIPT_DIR"
 
 echo "========================================================================="
 echo "  VOID VAULT — Dual-Engine Digital Forensics & Data Sanitization"
-echo "  NTRO Problem Statement 26149 • NIST SP 800-88 • IEEE 2883"
+echo "  Goa Builds • NIST SP 800-88 • IEEE 2883"
 echo "========================================================================="
 
 # 1. Try native desktop binary

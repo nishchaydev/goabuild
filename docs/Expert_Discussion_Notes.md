@@ -1,16 +1,16 @@
 # 🎓 Expert Discussion Notes & Technical Mentorship Record
 
-> **Project:** VOID VAULT (PS-26149)  
+> **Project:** VOID VAULT (Goa Builds)  
 > **Faculty Mentor & Expert:** Prof. Radheshyam Acholiya, Head of Department (HOD) CSE  
 > **Institution:** Chameli Devi Group of Institutions (CDGI)  
 > **Date of Mentorship Session:** 18 September 2026  
-> **Team:** eMitra (Team ID: 146878) • Smart India Hackathon 2026 (NTRO)  
+> **Team:** eMitra (Team ID: 146878) • Goa Builds (NTRO)  
 > **Session Focus:** Memory-Safe Rust Architecture, Solid-State Sanitization, and BSA 2023 §63 Court Compliance
 
 ---
 
 ## 📋 1. Meeting Agenda & Scope of Discussion
-The mentorship session focused on four critical engineering and operational dimensions for the **NTRO Smart India Hackathon 2026** submission:
+The mentorship session focused on four critical engineering and operational dimensions for the **NTRO Goa Builds** submission:
 1. **Low-Level Storage Architecture:** Assessing write-caching, Flash Translation Layers (FTL), and wear-leveling risks on modern NVMe and SSD storage.
 2. **Statutory Legal Compliance:** Transitioning from the legacy Indian Evidence Act (IEA §65B) to the newly enacted **Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63**.
 3. **Forensic Carving Rigor:** Validating carving heuristics, cluster-gap reassembly (BGC), and confidence scoring.
@@ -54,4 +54,4 @@ The mentorship session focused on four critical engineering and operational dime
 ---
 
 ## ✍️ Mentorship Verification
-The guidance and recommendations recorded above have been fully incorporated into the production build of Void Vault for the SIH 2026 evaluation.
+The guidance and recommendations recorded above have been fully incorporated into the production build of Void Vault for the Goa Builds evaluation.

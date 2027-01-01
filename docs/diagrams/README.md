@@ -1,6 +1,6 @@
-# 📐 System Architecture & Forensic Pipeline Diagrams — PS-26149
+# 📐 System Architecture & Forensic Pipeline Diagrams — Goa Builds
 
-This directory contains the complete set of native **Mermaid UML diagrams** for **PS-26149 (National Technical Research Organisation — NTRO)**. All diagrams render directly on GitHub and can be exported for SIH presentation slide decks.
+This directory contains the complete set of native **Mermaid UML diagrams** for **Goa Builds (National Technical Research Organisation — NTRO)**. All diagrams render directly on GitHub and can be exported for Goa Builds presentation slide decks.
 
 ---
 
@@ -164,4 +164,4 @@ graph LR
 ## 3. How to Use in Presentations
 
 1. **GitHub Native Render:** Viewing these markdown files directly on GitHub renders the diagrams automatically in high resolution.
-2. **Export to PNG/SVG:** You can paste the code into [mermaid.live](https://mermaid.live) to download high-resolution PNG or SVG assets for your official SIH presentation slides.
+2. **Export to PNG/SVG:** You can paste the code into [mermaid.live](https://mermaid.live) to download high-resolution PNG or SVG assets for your official Goa Builds presentation slides.

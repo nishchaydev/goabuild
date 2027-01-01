@@ -1,4 +1,4 @@
-// PS-26149 Forensic API Client
+// Goa Builds Forensic API Client
 const API_BASE = 'http://127.0.0.1:5001';
 
 export async function fetchDevices() {

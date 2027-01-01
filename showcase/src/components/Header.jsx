@@ -80,7 +80,7 @@ export default function Header({ onReplayBoot }) {
             )}
 
             <a
-              href="https://github.com/nishchaydev/sih2026"
+              href="https://github.com/nishchaydev/goabuild"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-mono font-medium text-neutral-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 rounded-full transition-all duration-200 backdrop-blur-md"
@@ -143,7 +143,7 @@ export default function Header({ onReplayBoot }) {
               </button>
             )}
             <a
-              href="https://github.com/nishchaydev/sih2026"
+              href="https://github.com/nishchaydev/goabuild"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center gap-2 py-2 text-xs font-mono text-neutral-200 bg-white/5 border border-white/10 rounded-full"

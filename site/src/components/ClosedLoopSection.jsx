@@ -152,7 +152,7 @@ const EXPERIMENTS = [
 
 export default function ClosedLoopSection() {
   const [selectedExp, setSelectedExp] = useState(null);
-  const repoBase = "https://github.com/nishchaydev/Void-Vault/blob/main/validation";
+  const repoBase = "https://github.com/nishchaydev/goabuild/blob/main/validation";
   const rawBase = "https://raw.githubusercontent.com/nishchaydev/Void-Vault/main/validation";
 
   return (
@@ -236,11 +236,11 @@ export default function ClosedLoopSection() {
               </h3>
             </div>
             <p className="text-xs text-neutral-400 mt-1">
-              Build of Record: <code className="text-orange-400 font-mono">v1.0-sih-r2</code> | Commit: <code className="text-neutral-300 font-mono">75858ab</code> | Schema: <span className="text-neutral-300">Draft 2020-12</span>
+              Build of Record: <code className="text-orange-400 font-mono">v1.0-goabuilds-r2</code> | Commit: <code className="text-neutral-300 font-mono">75858ab</code> | Schema: <span className="text-neutral-300">Draft 2020-12</span>
             </p>
           </div>
           <a
-            href="https://github.com/nishchaydev/Void-Vault/tree/main/validation"
+            href="https://github.com/nishchaydev/goabuild/tree/main/validation"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-orange-500/30 bg-orange-500/10 hover:bg-orange-500/20 text-orange-400 text-xs font-mono transition-colors"

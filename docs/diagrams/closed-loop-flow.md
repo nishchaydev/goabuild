@@ -1,4 +1,4 @@
-# Closed-Loop Verification Flow — PS-26149
+# Closed-Loop Verification Flow — Goa Builds
 
 > The core USP: Erasure, Carving, and Certification form a self-verifying feedback loop.
 

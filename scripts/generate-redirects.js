@@ -25,7 +25,7 @@ function parseLinksYml(content) {
   return slugs;
 }
 
-const BASE_URL = 'https://nishchaydev.github.io/Void-Vault';
+const BASE_URL = 'https://nishchaydev.github.io/goabuild';
 
 function generateRedirectHTML(slug, dest, description) {
   const fullDest = dest.startsWith('http') ? dest : `${BASE_URL}${dest.startsWith('/') ? '' : '/'}${dest}`;

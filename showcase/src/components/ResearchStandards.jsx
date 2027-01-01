@@ -202,7 +202,7 @@ export default function ResearchStandards() {
                 </div>
               </div>
               <a
-                href="https://github.com/nishchaydev/sih2026/tree/main/research/anti-piracy"
+                href="https://github.com/nishchaydev/goabuild/tree/main/research/anti-piracy"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-2 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 text-xs font-mono whitespace-nowrap inline-flex items-center gap-1.5"
@@ -241,7 +241,7 @@ export default function ResearchStandards() {
 
                   <div className="pt-3 border-t border-white/[0.06] flex items-center justify-between relative z-10">
                     <a
-                      href={`https://github.com/nishchaydev/sih2026/blob/main/research/anti-piracy/${dossier.file}`}
+                      href={`https://github.com/nishchaydev/goabuild/blob/main/research/anti-piracy/${dossier.file}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-xs text-cyan-400 hover:text-cyan-300 font-mono transition-colors"

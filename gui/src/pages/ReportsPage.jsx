@@ -319,7 +319,7 @@ PART A - CERTIFICATE BY THE PERSON IN LAWFUL CONTROL OF COMPUTER / STORAGE MEDIA
 
 PART B - CERTIFICATE BY FORENSIC SCIENTIFIC EXAMINER
 1. Examiner Name & Station: ${selectedBsaReport.operator || 'Senior Digital Forensic Examiner (NTRO)'}
-2. Forensic Software: Void Vault Forensic Suite v1.2.0 (NTRO PS-26149)
+2. Forensic Software: Void Vault Forensic Suite v1.2.0 (Goa Builds)
 3. Cryptographic Verification Hash: ${selectedBsaReport.hash || chain.merkle_root}
 4. Hash Algorithm: SHA-256 (FIPS 180-4) & xxHash3-128 Readback
 5. Forensic Write-Block Policy: ${writeBlockLine}
@@ -354,7 +354,7 @@ Date: ${selectedBsaReport.date || new Date().toISOString()}
         <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="text-xs font-semibold uppercase px-2 py-0.5 rounded bg-orange-100 text-orange-900 tracking-wider">
-              NTRO PS-26149 Compliance
+              Goa Builds Compliance
             </span>
             <span className="text-xs text-[#7b7b78]">•</span>
             <span className="text-xs text-[#7b7b78]">Court-Admissible Evidence</span>
@@ -835,7 +835,7 @@ Date: ${selectedBsaReport.date || new Date().toISOString()}
                 <div className="space-y-2 pl-2">
                   <div>
                     <span className="text-[#7b7b78] block text-[10px] font-medium">1. Forensic Suite &amp; Tool Version:</span>
-                    <span className="font-semibold text-[#111111]">Void Vault Forensic Suite v1.2.0 (NTRO PS-26149)</span>
+                    <span className="font-semibold text-[#111111]">Void Vault Forensic Suite v1.2.0 (Goa Builds)</span>
                   </div>
                   <div>
                     <span className="text-[#7b7b78] block text-[10px] font-medium">2. Operation Executed &amp; Standard:</span>

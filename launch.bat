@@ -9,10 +9,10 @@ if %errorLevel% neq 0 (
     exit /b
 )
 
-title Void Vault Forensics Workstation (NTRO PS-26149)
+title Void Vault Forensics Workstation (Goa Builds)
 echo =========================================================================
 echo   VOID VAULT — Dual-Engine Digital Forensics & Data Sanitization
-echo   NTRO Problem Statement 26149 • NIST SP 800-88 • IEEE 2883
+echo   Goa Builds • NIST SP 800-88 • IEEE 2883
 echo =========================================================================
 echo.
 

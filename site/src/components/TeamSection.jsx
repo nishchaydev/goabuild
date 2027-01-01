@@ -20,7 +20,7 @@ export default function TeamSection() {
             The Team Behind Void Vault
           </h2>
           <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-            Representing Smart India Hackathon 2026 for Problem Statement PS-26149 (NTRO). Specializing in low-level systems programming, adversarial file carving, and judicial cryptographic audit trails.
+            Representing Goa Builds for Problem Statement Goa Builds (NTRO). Specializing in low-level systems programming, adversarial file carving, and judicial cryptographic audit trails.
           </p>
         </div>
 
@@ -92,7 +92,7 @@ export default function TeamSection() {
         <div className="mt-12 p-5 rounded-2xl bg-white/[0.02] border border-white/[0.08] text-center max-w-xl mx-auto flex items-center justify-center gap-3 backdrop-blur-md">
           <Award className="w-5 h-5 text-orange-500 shrink-0" />
           <p className="text-xs font-mono text-neutral-300">
-            Team eMitra • Smart India Hackathon 2026 Grand Finale • NTRO PS-26149
+            Team eMitra • Goa Builds Grand Finale • Goa Builds
           </p>
         </div>
 

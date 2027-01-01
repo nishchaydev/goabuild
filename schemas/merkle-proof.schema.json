@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nishchaydev.github.io/Void-Vault/schemas/merkle-proof.schema.json",
+  "$id": "https://nishchaydev.github.io/goabuild/schemas/merkle-proof.schema.json",
   "title": "Void Vault Merkle Proof",
   "description": "Proof that a specific audit entry is included in a session's Merkle tree.",
   "type": "object",

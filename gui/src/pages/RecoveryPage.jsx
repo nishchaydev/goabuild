@@ -279,7 +279,7 @@ export default function RecoveryPage() {
         <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="text-xs font-semibold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-900 tracking-wider">
-              NTRO PS-26149 Module 3
+              Goa Builds Module 3
             </span>
             <span className="text-xs text-[#7b7b78]">•</span>
             <span className="text-xs text-[#7b7b78]">Forensic Data Recovery</span>

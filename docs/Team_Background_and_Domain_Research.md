@@ -1,6 +1,6 @@
 # 👥 Team eMitra — Domain Research & Technical Background
 
-> **Smart India Hackathon 2026 • Problem Statement ID: SIH26149**  
+> **Program: Goa Builds**  
 > **Organization: National Technical Research Organisation (NTRO)**  
 > **Team ID: 146878 | Team Name: eMitra**
 

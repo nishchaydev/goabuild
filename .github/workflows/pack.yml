@@ -42,11 +42,11 @@ jobs:
 
           # Create the ZIP
           cd pack-staging
-          zip -r ../SIH26149_evaluator-pack.zip .
+          zip -r ../GoaBuilds_evaluator-pack.zip .
           cd ..
 
           # Generate SHA256SUMS
-          sha256sum SIH26149_evaluator-pack.zip > SHA256SUMS
+          sha256sum GoaBuilds_evaluator-pack.zip > SHA256SUMS
           echo "Pack built successfully."
           cat SHA256SUMS
 
@@ -55,7 +55,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            SIH26149_evaluator-pack.zip
+            GoaBuilds_evaluator-pack.zip
             SHA256SUMS
 
       - name: Upload pack as artifact
@@ -64,5 +64,5 @@ jobs:
         with:
           name: evaluator-pack
           path: |
-            SIH26149_evaluator-pack.zip
+            GoaBuilds_evaluator-pack.zip
             SHA256SUMS

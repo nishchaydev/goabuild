@@ -10,9 +10,9 @@ export const governmentImpactConfig = {
 
   // Critical NTRO Highlighted Box
   ntroHighlight: {
-    badge: "Specialized Analysis: PS-26149",
+    badge: "Specialized Analysis: Goa Builds",
     title: "Potential Relevance to NTRO (National Technical Research Organisation)",
-    context: "Designed to directly address the operational imperatives outlined in Problem Statement PS-26149:",
+    context: "Designed to directly address the operational imperatives outlined in Problem Statement Goa Builds:",
     capabilities: [
       {
         title: "Sensitive Media Handling in Classified SCIFs",
@@ -35,7 +35,7 @@ export const governmentImpactConfig = {
         detail: "Replaces reliance on 3 to 5 commercial foreign tools (e.g. Blancco, DBAN) with an auditable, sovereign Indian software platform."
       }
     ],
-    disclaimer: "Note: Phrased strictly as potential sovereign applications aligned with Problem Statement PS-26149. Void Vault does not claim official adoption, endorsement, or deployment by NTRO."
+    disclaimer: "Note: Phrased strictly as potential sovereign applications aligned with Problem Statement Goa Builds. Void Vault does not claim official adoption, endorsement, or deployment by NTRO."
   },
 
   // 5 Strategic Pillars

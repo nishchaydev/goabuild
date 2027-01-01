@@ -68,7 +68,7 @@ fn main() -> Result<()> {
     let running = Arc::new(AtomicBool::new(true));
     let r = running.clone();
     ctrlc::set_handler(move || {
-        println!("\n{}", "Shutting down PS-26149...".yellow().bold());
+        println!("\n{}", "Shutting down Goa Builds...".yellow().bold());
         r.store(false, Ordering::SeqCst);
         std::process::exit(0);
     })
@@ -385,7 +385,7 @@ fn print_settings_info(groq_client: &Option<ai::groq::GroqClient>) {
     println!(
         "    {:<20} {}",
         "Tool:".dimmed(),
-        "PS-26149 Secure Drive Eraser"
+        "Goa Builds Secure Drive Eraser"
     );
     println!(
         "    {:<20} {}",

@@ -64,7 +64,7 @@ jobs:
             --exclude 'localhost'
             --exclude '127.0.0.1'
             --exclude 'pending'
-            --exclude 'https://github.com/nishchaydev/Void-Vault/releases.*'
+            --exclude 'https://github.com/nishchaydev/goabuild/releases.*'
             --exclude 'https://nishchaydev.github.io/.*'
             '**/*.md'
             '**/*.html'

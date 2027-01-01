@@ -51,4 +51,4 @@ Void Vault includes an optional, tightly constrained Groq LLaMA 3.3 70B copilot 
 Internal platform communications utilize a Localhost REST API bound to `127.0.0.1` on a dynamically assigned, random port. The Tauri command bridge facilitates GUI-to-backend operations. The system runs no external network listener of any kind.
 
 ---
-Independent SIH 2026 submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.

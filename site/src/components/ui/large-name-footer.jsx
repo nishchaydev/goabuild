@@ -45,13 +45,19 @@ export function LargeNameFooter() {
             </div>
             <div>
               <h2 className="text-xl font-bold tracking-tight text-white font-sans uppercase group-hover:text-orange-400 transition-colors">VOID VAULT</h2>
-              <p className="text-[10px] font-mono text-neutral-400 tracking-wider">NTRO PS SIH26149 • Team eMitra</p>
+              <p className="text-[10px] font-mono text-neutral-400 tracking-wider">Goa Builds • Team eMitra</p>
             </div>
           </button>
 
           <p className="text-sm text-neutral-400 mt-3 max-w-[340px] leading-relaxed">
-            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for SIH 2026 Problem Statement PS-26149 (NTRO).
+            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for Goa Builds (NTRO).
           </p>
+
+          <img
+            src={`${import.meta.env.BASE_URL}brand/goa_builds_logo.png`}
+            alt="Goa Builds"
+            className="mt-4 h-11 w-auto rounded-md border border-white/10 bg-white/5 p-0.5 object-contain"
+          />
 
           {/* Quick Connect Tray */}
           <div className="relative flex items-center gap-1.5 p-1.5 rounded-2xl bg-neutral-950 border border-white/[0.08] shadow-2xl mt-6 max-w-max select-none">
@@ -59,7 +65,7 @@ export function LargeNameFooter() {
 
             {/* GitHub */}
             <a
-              href="https://github.com/nishchaydev/sih2026"
+              href="https://github.com/nishchaydev/goabuild"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub Repository"
@@ -127,7 +133,7 @@ export function LargeNameFooter() {
           </div>
 
           <p className="text-xs text-neutral-500 mt-6 font-mono">
-            Smart India Hackathon 2026 • Team eMitra • NTRO PS-26149
+            Goa Builds • Team eMitra • Goa Builds
           </p>
         </div>
 
@@ -158,11 +164,11 @@ export function LargeNameFooter() {
           <div>
             <h3 className="font-semibold text-neutral-200 text-xs font-mono uppercase tracking-wider mb-3">Public Hub</h3>
             <ul className="space-y-2 text-sm">
-              <li><a href="https://github.com/nishchaydev/Void-Vault" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors inline-flex items-center gap-1">Public Repo <ExternalLink className="w-3 h-3" /></a></li>
+              <li><a href="https://github.com/nishchaydev/goabuild" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors inline-flex items-center gap-1">Public Repo <ExternalLink className="w-3 h-3" /></a></li>
               <li><button onClick={handleNav('pack')} className="text-neutral-400 hover:text-white transition-colors cursor-pointer text-left">Offline Pack</button></li>
               <li><button onClick={handleNav('faq')} className="text-neutral-400 hover:text-white transition-colors cursor-pointer text-left">Evaluator FAQ</button></li>
               <li><button onClick={handleNav('demo')} className="text-neutral-400 hover:text-white transition-colors cursor-pointer text-left">Video Walkthrough</button></li>
-              <li><a href="https://github.com/nishchaydev/Void-Vault/blob/main/ps-matrix.md" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors inline-flex items-center gap-1">PS Traceability <ExternalLink className="w-3 h-3" /></a></li>
+              <li><a href="https://github.com/nishchaydev/goabuild/blob/main/ps-matrix.md" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors inline-flex items-center gap-1">PS Traceability <ExternalLink className="w-3 h-3" /></a></li>
             </ul>
           </div>
 

@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/SIH_2026-PS_26149-0052CC?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="assets/brand/goa_builds_logo.png" alt="Goa Builds" width="240" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Program-Goa_Builds-0052CC?style=for-the-badge&logo=target&logoColor=white" />
   <img src="https://img.shields.io/badge/NTRO-National_Technical_Research_Organisation-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
   <img src="https://img.shields.io/badge/Theme-Blockchain_%26_Cybersecurity-6B46C1?style=for-the-badge&logo=lock&logoColor=white" />
   <img src="https://img.shields.io/badge/Category-Software-2E7D32?style=for-the-badge" />
@@ -31,7 +35,7 @@
 
 | Section | Description | Direct Link |
 | :--- | :--- | :--- |
-| **Problem Statement** | NTRO requirements, scope, background, and deliverables | [📖 Read PS Scope](#-problem-statement-sih-26149) |
+| **Problem Statement** | NTRO requirements, scope, background, and deliverables | [📖 Read PS Scope](#-program-overview-goa-builds) |
 | **Core Innovations** | The 4 breakthrough capabilities that make Void Vault unique | [🔥 Read Innovations](#-the-4-breakthrough-innovations) |
 | **System Architecture** | Full visual schematics, low-level I/O, and data pipelines | [🏛️ View Architecture](#-architecture-blueprint) |
 | **Module Deep-Dives** | Complete engineering manuals for Modules 1 through 7 | [📚 Explore Modules](#-modular-subsystems-m1---m7) |
@@ -42,11 +46,11 @@
 
 ---
 
-## 🎯 Problem Statement (SIH 26149)
+## 🎯 Program Overview (Goa Builds)
 
 | Parameter | Official Specification |
 | :--- | :--- |
-| **Problem Statement ID** | **26149** |
+| **Program** | **Goa Builds** |
 | **Title** | **Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization** |
 | **Ministry / Organization** | **National Technical Research Organisation (NTRO)** |
 | **Department** | **National Technical Research Organisation (NTRO)** |
@@ -247,7 +251,7 @@ Physical benchmarks measured on dedicated hardware (AMD Ryzen 7 5800X, 32GB DDR4
 ## 📁 Repository File Structure
 
 ```
-Void-Vault/
+goabuild/
 ├── ps149/                         # 🦀 Pure Rust Core Engine (95+ source files, 600KB+)
 │   ├── Cargo.toml                 # Dependencies (sha2, rayon, crossbeam, windows, io-uring)
 │   └── src/
@@ -278,8 +282,8 @@ Void-Vault/
 │   ├── PERFORMANCE_EVALUATION_REPORT.md # 18KB Empirical hardware benchmark report
 │   ├── RESEARCH_PAPERS_BIBLIOGRAPHY.md  # 15.5KB Curated 52-paper literature review
 │   ├── RESEARCH_REPORT.md         # 22.5KB Academic research report
-│   ├── SIH_PRESENTATION_GUIDE.md  # 17.8KB Jury defense script, Q&A, and talking points
-│   ├── Problem_Statement_Analysis_PS26149.pdf # Official PS analysis document
+│   ├── GOA_BUILDS_PRESENTATION_GUIDE.md  # 17.8KB Jury defense script, Q&A, and talking points
+│   ├── Problem_Statement_Analysis.pdf # Official PS analysis document
 │   ├── Team_Background_and_Domain_Research.docx # Official domain research document
 │   ├── 50_Research_Papers_Bibliography.pdf # Official 50+ papers bibliography
 │   ├── Comparative_Study_of_Existing_Tools.docx # Official competitive study document
@@ -300,13 +304,13 @@ Void-Vault/
 ### Option 1: One-Click Windows Setup (Recommended)
 Open PowerShell as **Administrator** and run:
 ```powershell
-git clone https://github.com/nishchaydev/Void-Vault.git
-cd Void-Vault
+git clone https://github.com/nishchaydev/goabuild.git
+cd goabuild
 .\setup.ps1
 ```
 
 ### Option 2: Pre-Built Release Binaries
-Pre-compiled standalone binaries are available under [GitHub Releases](https://github.com/nishchaydev/Void-Vault/releases):
+Pre-compiled standalone binaries are available under [GitHub Releases](https://github.com/nishchaydev/goabuild/releases):
 - `VoidVault.exe` (9.9 MB) — Native desktop GUI (Tauri + React).
 - `ps149-cli.exe` (5.7 MB) — High-throughput 24/7 command-line interface.
 
@@ -340,7 +344,7 @@ Void Vault is engineered to satisfy the strictest Indian and international stand
 ## 👥 Engineering Team & Credits
 
 **Team eMitra (Team ID: 146878)**  
-*Smart India Hackathon 2026 • Problem Statement ID: 26149*  
+*Program: Goa Builds*  
 *Organization: National Technical Research Organisation (NTRO)*
 
 ---

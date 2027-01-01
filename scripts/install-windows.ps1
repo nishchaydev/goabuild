@@ -1,5 +1,5 @@
 # Void Vault — Windows Hassle-Free Installer & Desktop Packager
-# Problem Statement ID: 26149 (NTRO)
+# Program: Goa Builds (NTRO)
 # Run in PowerShell (Administrator recommended for raw drive operations)
 
 param(
@@ -14,7 +14,7 @@ $ErrorActionPreference = "Stop"
 Write-Host ""
 Write-Host "  ╔═════════════════════════════════════════════════════════════════════╗" -ForegroundColor Cyan
 Write-Host "  ║  VOID VAULT — Dual-Engine Digital Forensics & Data Sanitization     ║" -ForegroundColor Cyan
-Write-Host "  ║  NTRO PS-26149 • NIST SP 800-88 • IEEE 2883 • CFTT-DR Validated    ║" -ForegroundColor Cyan
+Write-Host "  ║  Goa Builds • NIST SP 800-88 • IEEE 2883 • CFTT-DR Validated    ║" -ForegroundColor Cyan
 Write-Host "  ╚═════════════════════════════════════════════════════════════════════╝" -ForegroundColor Cyan
 Write-Host ""
 
@@ -134,7 +134,7 @@ $wshShell = New-Object -ComObject WScript.Shell
 $shortcut = $wshShell.CreateShortcut($shortcutPath)
 $shortcut.TargetPath = $targetApp
 $shortcut.WorkingDirectory = $deployDir
-$shortcut.Description = "Void Vault — Forensic Data Sanitization & Recovery (NTRO PS-26149)"
+$shortcut.Description = "Void Vault — Forensic Data Sanitization & Recovery (Goa Builds)"
 if (Test-Path "$PSScriptRoot\..\gui\src-tauri\icons\icon.ico") {
     $shortcut.IconLocation = "$PSScriptRoot\..\gui\src-tauri\icons\icon.ico"
 }

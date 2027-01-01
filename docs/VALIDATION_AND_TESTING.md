@@ -1,5 +1,5 @@
 # 🛡️ Validation & Testing Report — Deliverable #7
-## NTRO Problem Statement PS-26149: Integrated Secure Data Erasure & Advanced File Recovery Tool
+## NTRO Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
 ### National Technical Research Organisation (NTRO) — Theme: Blockchain & Cybersecurity
 
 ---
@@ -8,7 +8,7 @@
 **Version:** 1.0.0 (Defense & Production Grade)  
 **Security Classification:** RESTRICTED / OFFICIAL COMPLIANCE DOCUMENTATION  
 **Target System:** Void Vault (`ps149`) — Rust 2021 Multi-Platform Forensic Core  
-**Test Suite Status:** **152/152 Tests Passing (100% Green Build: 76 in `ps149_core`, 76 in `ps149`)** — *not reconfirmed against a live `cargo test` run in this repo; `SIH_PPT_Content.md` and `docs/SIH_PRESENTATION_GUIDE.md` cite 78/78 and 30/30 respectively for the same suite. Run `cargo test` for real and reconcile before citing a specific count to an evaluator.*  
+**Test Suite Status:** **152/152 Tests Passing (100% Green Build: 76 in `ps149_core`, 76 in `ps149`)** — *not reconfirmed against a live `cargo test` run in this repo; `GOA_BUILDS_PPT_Content.md` and `docs/GOA_BUILDS_PRESENTATION_GUIDE.md` cite 78/78 and 30/30 respectively for the same suite. Run `cargo test` for real and reconcile before citing a specific count to an evaluator.*  
 **Evaluation Standards:** NIST SP 800-88 Rev. 1, NIST CFTT, IEEE 2883-2022, ISO/IEC 27037, BSA 2023 Section 63  
 
 ---
@@ -16,7 +16,7 @@
 ## 1. Executive Summary & Testing Scope
 
 ### 1.1 Scope and Objectives
-The **PS-26149 Forensic Suite ("Void Vault")** is an integrated forensic software platform designed for the National Technical Research Organisation (NTRO) under the Smart India Hackathon (SIH) 2026. The platform bridges two opposing yet fundamentally connected domains of modern cyber operations:
+The **Goa Builds Forensic Suite ("Void Vault")** is an integrated forensic software platform designed for the National Technical Research Organisation (NTRO) under the Goa Builds 2026. The platform bridges two opposing yet fundamentally connected domains of modern cyber operations:
 1. **The Defensive Subsystem (Sanitization & Anti-Forensic Neutralization):** High-assurance, non-recoverable destruction of electronic records, file slack, Alternate Data Streams (ADS), Master File Table (MFT) residual metadata, and raw drive sectors across physical storage media (USB flash drives, magnetic media, SATA SSDs, and NVMe drives).
 2. **The Offensive Subsystem (Deep File Recovery & Forensic Carving):** Advanced carving of unallocated clusters, damaged disk images, and deleted file systems, featuring **Byte Frequency Distribution (BFD)** 256-bin histogram classification, **Bifragment Gap Carving (BGC)** for non-contiguous fragments, and filesystem-aware metadata recovery (NTFS MFT records and ext4 journal inodes).
 3. **The Evidentiary Subsystem (Cryptographic Audit & Legal Admissibility):** Real-time generation of tamper-evident, locally hash-chained SHA-256 audit entries with a Merkle root (verified prev-hash linkage and tamper detection), producing court-admissible electronic certificates under **Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)**. (External blockchain/RFC 3161 anchoring is roadmap, not implemented.)
@@ -513,7 +513,7 @@ Void Vault autonomously synthesizes official statutory certificates conforming t
 2. **Part B (Forensic Technical Examiner Certification):**
    - Examiner credentials and CERT-In empaneled expert designation.
    - Cryptographic pre-operation and post-operation SHA-256 digests and xxHash3 verification.
-   - Software identification and version lock (`Void Vault PS-26149 Forensic Suite v1.2.0-stable`).
+   - Software identification and version lock (`Void Vault Goa Builds Forensic Suite v1.2.0-stable`).
    - Cryptographic Audit Trail anchor referencing the exact SHA-256 Merkle root.
    - Affirmation of OS-Level Storage Device Policies Write-Protect status (`Active / Verified`).
    - Affirmation of SMART Attribute `0x05` (G-List / Reallocated Sectors) inspection confirming zero quarantined sector leakage.
@@ -535,14 +535,14 @@ The **IEEE Standard for Sanitizing Storage (IEEE 2883-2022)** specifies sanitiza
 
 ## 7. Conclusion & Operational Certification
 
-Based on the execution of **152 deterministic unit and integration tests**, comprehensive **NIST CFTT test protocols (DS-01 through DS-05, DR-01 through DR-07, IV-01 through IV-03)**, and physical hardware validation on both **SanDisk Cruzer Force flash media** and **high-speed NVMe controllers**, the **PS-26149 Forensic Suite ("Void Vault")** is certified fully compliant with all technical and legal specifications established by the National Technical Research Organisation (NTRO).
+Based on the execution of **152 deterministic unit and integration tests**, comprehensive **NIST CFTT test protocols (DS-01 through DS-05, DR-01 through DR-07, IV-01 through IV-03)**, and physical hardware validation on both **SanDisk Cruzer Force flash media** and **high-speed NVMe controllers**, the **Goa Builds Forensic Suite ("Void Vault")** is certified fully compliant with all technical and legal specifications established by the National Technical Research Organisation (NTRO).
 
 The software provides defense-grade assurance that erased data is mathematically unrecoverable, carved evidence is strictly preserved without modification, and every forensic action is recorded in a locally hash-chained, tamper-evident cryptographic audit ledger with a verifiable Merkle root.
 
 
 ---
-**Submitted By:** SIH 2026 Student Team (Problem Statement ID 26149)  
+**Submitted By:** Goa Builds Student Team (Problem Statement ID Goa Builds)  
 **Project:** Void Vault — Integrated Secure Data Erasure & Advanced File Recovery Tool  
 **Problem Statement Ministry / Agency:** National Technical Research Organisation (NTRO)  
-**Submission Status:** Complete, Hardened & Ready for SIH Evaluation / Jury Demonstration  
+**Submission Status:** Complete, Hardened & Ready for Goa Builds Evaluation / Jury Demonstration  
 **Verification Date:** 2026-09-06  

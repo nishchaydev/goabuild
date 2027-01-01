@@ -1,5 +1,5 @@
 # ⚡ Performance Architecture & Estimation Report — Deliverable #10
-## NTRO Problem Statement PS-26149: Integrated Secure Data Erasure & Advanced File Recovery Tool
+## NTRO Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
 ### National Technical Research Organisation (NTRO) — Theme: Blockchain & Cybersecurity
 
 ---
@@ -39,7 +39,7 @@
 
 ## 1. Executive Summary
 
-The **PS-26149 Forensic Suite ("Void Vault")** was designed around a stated performance goal:
+The **Goa Builds Forensic Suite ("Void Vault")** was designed around a stated performance goal:
 avoid the I/O bottlenecks and memory bloat common in legacy erasure/forensics tooling, using:
 
 - **Double-buffered pipelined I/O** (`src/sanitize/pipeline.rs`) — overlaps pattern generation
@@ -209,7 +209,7 @@ Eraser, DBAN, Microsoft SDelete, PhotoRec, and Autopsy (e.g. "Blancco ~950 MB/s"
 invented for this report and have been removed; this project has not benchmarked any of
 those tools.
 
-| Capability | Void Vault (PS-26149) | Blancco Eraser | DBAN | MS SDelete | PhotoRec | Autopsy/TSK |
+| Capability | Void Vault (Goa Builds) | Blancco Eraser | DBAN | MS SDelete | PhotoRec | Autopsy/TSK |
 |---|---|---|---|---|---|---|
 | Architecture | Rust 2021, native | Proprietary | C, Linux 2.6 | C++, Win32 | C | Java/C++ |
 | Platform | Windows (primary), Linux backend scaffolded — see `REMAINING_WORK.md` P1 #7 for what's not yet wired | Custom Linux OS | Custom boot USB | Windows only | Win/Linux/Mac | Win/Linux/Mac |
@@ -260,7 +260,7 @@ for this tool** — that requires the benchmark pass described in §4, which has
 run.
 
 ---
-**Submitted By:** SIH 2026 Student Team (Problem Statement ID 26149)
+**Submitted By:** Goa Builds Student Team (Problem Statement ID Goa Builds)
 **Project:** Void Vault — Forensic Computing & Erasure Suite
 **Problem Statement Ministry / Agency:** National Technical Research Organisation (NTRO)
 **Submission Status:** Architecture documented and verified against source; empirical

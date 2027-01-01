@@ -8,8 +8,8 @@ export default function VerifySection() {
 
   const SNIPPETS = {
     schema: `# 1. Clone public validation repository
-git clone https://github.com/nishchaydev/Void-Vault.git
-cd Void-Vault
+git clone https://github.com/nishchaydev/goabuild.git
+cd goabuild
 
 # 2. Validate all 12 experiment summaries against JSON schema
 python -c "
@@ -36,7 +36,7 @@ openssl dgst -sha256 -verify ed25519_authority.pub \\
   -signature sample_artifacts/certificate_001.sig \\
   sample_artifacts/certificate_001.json
 
-# Verified OK: Certificate issued by Void Vault Engine v1.0-sih-r2
+# Verified OK: Certificate issued by Void Vault Engine v1.0-goabuilds-r2
 # Matches Merkle Root: c78ebe9a37d7df226cfc65dc3a158e86e6f070a4`
   };
 

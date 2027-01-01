@@ -1,7 +1,7 @@
-# 🛡️ Project Achievements Report — SIH 2026 (PS-26149)
+# 🛡️ Project Achievements Report — Goa Builds
 
 **Project Title:** Integrated Secure Data Erasure & Advanced File Recovery Tool for Digital Forensics and Data Sanitization  
-**Problem Statement ID:** PS-26149  
+**Problem Statement ID:** Goa Builds  
 **Organization:** National Technical Research Organisation (NTRO)  
 **Theme:** Blockchain & Cybersecurity  
 **Core Implementation:** Rust 2021 (Native Win32 Low-Level Direct I/O — `CreateFileW` + `WriteFile` + `FlushFileBuffers`)  
@@ -24,7 +24,7 @@
 
 ## Executive Summary
 
-The **PS-26149** tool is an enterprise- and defense-grade forensic utility built in high-performance, memory-safe Rust. It addresses the dual requirements of modern digital forensics and cybersecurity:
+The **Goa Builds** tool is an enterprise- and defense-grade forensic utility built in high-performance, memory-safe Rust. It addresses the dual requirements of modern digital forensics and cybersecurity:
 1. **The Defense (Data Sanitization):** Permanent, non-recoverable destruction of sensitive digital assets across physical drives, volumes, and individual files, neutralizing Alternate Data Streams (ADS), cluster slack space, and MFT directory records.
 2. **The Offense (Forensic Investigation):** Deep carving and recovery of deleted, corrupted, or hidden artifacts from unallocated clusters, raw drive images, or damaged media, including **Bifragment Gap Carving (BGC)**, **Byte Frequency Distribution (BFD)** classification, and structural validation.
 3. **The Proof (Audit & Legal Admissibility):** Tamper-evident cryptographic logging anchored in a local SHA-256 Merkle chain, producing court-admissible electronic certificates under **Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)**.
@@ -123,7 +123,7 @@ The **PS-26149** tool is an enterprise- and defense-grade forensic utility built
 ---
 
 ### 6. Module 6: Live Battle Demo Engine
-- Built specifically for SIH & NTRO evaluation panels to prove capabilities in **60 seconds**:
+- Built specifically for Goa Builds & NTRO evaluation panels to prove capabilities in **60 seconds**:
   1. **Phase 1 (Seeding):** Generates dummy classified defense files (`TOP_SECRET_OPERATION_CHAKRAVUHYA.pdf`, `SATELLITE_SURVEILLANCE_GEO.jpg`, `CIPHER_TELEMETRY_KEYS.zip`).
   2. **Phase 2 (Vulnerability):** Simulates standard Windows deletion / quick format (leaving raw clusters intact).
   3. **Phase 3 (Offense):** Runs the Carver $\to$ **100% file recovery demonstrated**.
@@ -154,7 +154,7 @@ Complete Mermaid UML diagrams are documented and rendered in `docs/diagrams/`:
 - **[Closed-Loop Verification Flow](docs/diagrams/closed-loop-flow.md):** The defensive/offensive closed feedback loop (Erase $\to$ Carve $\to$ Certify).
 - **[4-Phase Forensic File Shredder](docs/diagrams/shredder-pipeline.md):** Detailed breakdown of ADS wiping, cluster overwriting, slack cleaning, and MFT scrambling.
 - **[Battle Demo & Internals](docs/diagrams/battle-demo-and-internals.md):** 60-second live evaluator sequence diagram, batched-read carver acceleration flow, and Merkle hash chain.
-- **[SIH Presentation Guide](docs/SIH_PRESENTATION_GUIDE.md):** Official 6-slide presentation blueprint, script, and evaluator Q&A defense playbook.
+- **[Goa Builds Presentation Guide](docs/GOA_BUILDS_PRESENTATION_GUIDE.md):** Official 6-slide presentation blueprint, script, and evaluator Q&A defense playbook.
 
 ---
 
@@ -178,10 +178,10 @@ Complete Mermaid UML diagrams are documented and rendered in `docs/diagrams/`:
 
 ```powershell
 # Run the native Rust backend server
-cd n:\SIH2026149\ps149
+cd n:\goabuild\ps149
 cargo run --release -- server --port 5001
 
 # In a separate terminal, run the Tauri / Web GUI
-cd n:\SIH2026149\gui
+cd n:\goabuild\gui
 npm run dev
 ```

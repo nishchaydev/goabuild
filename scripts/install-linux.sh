@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # Void Vault — Universal Linux Hassle-Free Installer
-# NTRO Problem Statement 26149: Secure Data Erasure & Advanced File Recovery
+# Goa Builds: Secure Data Erasure & Advanced File Recovery
 # ==============================================================================
 set -euo pipefail
 
@@ -15,7 +15,7 @@ echo -e "${CYAN}"
 cat << "EOF"
   ╔═════════════════════════════════════════════════════════════════════╗
   ║  VOID VAULT — Dual-Engine Digital Forensics & Data Sanitization     ║
-  ║  NTRO PS-26149 • NIST SP 800-88 • IEEE 2883 • CFTT-DR Validated    ║
+  ║  Goa Builds • NIST SP 800-88 • IEEE 2883 • CFTT-DR Validated    ║
   ╚═════════════════════════════════════════════════════════════════════╝
 EOF
 echo -e "${NC}"
@@ -113,7 +113,7 @@ cat << EOF > "$DESKTOP_ENTRY"
 [Desktop Entry]
 Name=Void Vault Forensics
 GenericName=Secure Data Erasure & File Recovery
-Comment=NTRO PS-26149 Forensics Workstation (NIST SP 800-88 / IEEE 2883)
+Comment=Goa Builds Forensics Workstation (NIST SP 800-88 / IEEE 2883)
 Exec=pkexec /usr/local/bin/void-vault
 Icon=voidvault
 Terminal=false

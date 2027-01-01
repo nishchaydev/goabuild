@@ -80,7 +80,7 @@ function SidebarInner() {
             >
               <div className="flex items-center gap-1.5">
                 <span className="text-[#111111] font-semibold text-sm tracking-tight">Void Vault</span>
-                <span className="text-[9px] bg-amber-100 text-amber-900 font-bold px-1.5 py-0.5 rounded tracking-wide">PS-26149</span>
+                <span className="text-[9px] bg-amber-100 text-amber-900 font-bold px-1.5 py-0.5 rounded tracking-wide">Goa Builds</span>
               </div>
               <span className="text-[10px] text-[#7b7b78] leading-tight">Digital Forensics Suite</span>
             </motion.div>
