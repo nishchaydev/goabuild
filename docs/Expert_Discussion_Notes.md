@@ -3,7 +3,7 @@
 > **Project:** VOID VAULT (Goa Builds)  
 > **Faculty Mentor & Expert:** Prof. Radheshyam Acholiya, Head of Department (HOD) CSE  
 > **Institution:** Chameli Devi Group of Institutions (CDGI)  
-> **Date of Mentorship Session:** 12 September 2026  
+> **Date of Mentorship Session:** 15 December 2026  
 > **Team:** eMitra (Team ID: 146878) • Goa Builds  
 > **Session Focus:** Memory-Safe Rust Architecture, Solid-State Sanitization, and BSA 2023 §63 Court Compliance
 

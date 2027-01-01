@@ -5,7 +5,7 @@
 > **Organization:** National Security, Defense & Law Enforcement Agencies  
 > **Faculty Guide & Mentor:** Prof. Radheshyam Acholiya, Head of Department (HOD) CSE  
 > **Institution:** Chameli Devi Group of Institutions (CDGI)  
-> **Date:** September 2026  
+> **Date:** 15 December 2026  
 > **Team:** eMitra (Team ID: 146878)
 
 ---
