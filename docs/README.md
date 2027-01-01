@@ -96,6 +96,7 @@ Formally compiled documents referenced on Slide 6 of the national presentation d
 - [📄 Problem Statement Analysis (PDF)](./Problem_Statement_Analysis.pdf) • [Markdown View](./Problem_Statement_Analysis.md)
 - [📝 Team Background & Domain Research (DOCX)](./Team_Background_and_Domain_Research.docx) • [Markdown View](./Team_Background_and_Domain_Research.md)
 - [📄 50+ Research Papers Bibliography (PDF)](./50_Research_Papers_Bibliography.pdf) • [Markdown View](./RESEARCH_PAPERS_BIBLIOGRAPHY.md)
+- [📝 Technical Specification & User Manual (DOCX)](./Technical_Specification_and_User_Manual.docx) • [Tech Spec MD](./TECHNICAL_SPECIFICATION.md) • [User Manual MD](./USER_MANUAL.md)
 - [📝 Comparative Study of Existing Tools (DOCX)](./Comparative_Study_of_Existing_Tools.docx) • [Markdown View](./Comparative_Study_of_Existing_Tools.md)
 
 ---

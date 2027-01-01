@@ -10,7 +10,7 @@
 ---
 
 ## 📋 1. Meeting Agenda & Scope of Discussion
-The mentorship session focused on four critical engineering and operational dimensions for the **NTRO Goa Builds** submission:
+The mentorship session focused on four critical engineering and operational dimensions for the **Goa Builds** submission:
 1. **Low-Level Storage Architecture:** Assessing write-caching, Flash Translation Layers (FTL), and wear-leveling risks on modern NVMe and SSD storage.
 2. **Statutory Legal Compliance:** Transitioning from the legacy Indian Evidence Act (IEA §65B) to the newly enacted **Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63**.
 3. **Forensic Carving Rigor:** Validating carving heuristics, cluster-gap reassembly (BGC), and confidence scoring.
