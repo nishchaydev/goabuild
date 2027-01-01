@@ -74,7 +74,7 @@ export default function FinalCTA() {
 
         {/* Closing Tag */}
         <div className="text-xs font-mono text-slate-400">
-          Goa Builds · Problem Statement Goa Builds (NTRO) · Team eMitra
+          Goa Builds · Problem Statement Goa Builds · Team eMitra
         </div>
 
       </div>

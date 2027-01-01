@@ -12,7 +12,7 @@ const iconMap = {
 };
 
 export default function GovernmentImpact() {
-  const { ntroHighlight, pillars } = governmentImpactConfig;
+  const { agencyHighlight, pillars } = governmentImpactConfig;
 
   return (
     <section id="impact" className="py-20 md:py-28 border-t border-white/[0.04] bg-[#050505] relative overflow-hidden">
@@ -34,7 +34,7 @@ export default function GovernmentImpact() {
           </p>
         </div>
 
-        {/* Highlighted Critical Callout: Potential Relevance to NTRO */}
+        {/* Highlighted Critical Callout: Potential Relevance to National Security & Defense Agencies */}
         <div className="group relative mb-16 p-6 sm:p-8 rounded-2xl border border-white/[0.08] bg-[#070A10] shadow-2xl overflow-hidden">
           <GlowingEffect hoverLiquid breathe spread={55} proximity={75} />
 
@@ -46,10 +46,10 @@ export default function GovernmentImpact() {
                 </div>
                 <div>
                   <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-orange-500 block">
-                    {ntroHighlight.badge}
+                    {agencyHighlight.badge}
                   </span>
                   <h3 className="text-xl sm:text-2xl font-bold text-white tracking-wide">
-                    {ntroHighlight.title}
+                    {agencyHighlight.title}
                   </h3>
                 </div>
               </div>
@@ -59,11 +59,11 @@ export default function GovernmentImpact() {
             </div>
 
             <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed mb-6 font-light">
-              {ntroHighlight.context}
+              {agencyHighlight.context}
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
-              {ntroHighlight.capabilities.map((cap, idx) => (
+              {agencyHighlight.capabilities.map((cap, idx) => (
                 <div key={idx} className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.06] flex flex-col justify-between">
                   <div>
                     <h4 className="text-xs font-bold text-orange-200 mb-1.5 flex items-center gap-1.5 font-mono">
@@ -82,7 +82,7 @@ export default function GovernmentImpact() {
             <div className="p-3.5 rounded-xl bg-black/40 border border-white/[0.08] flex items-start gap-2.5 text-xs text-neutral-400 font-mono">
               <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
               <p className="leading-relaxed font-light">
-                <strong className="text-neutral-300">Technical Context Disclaimer:</strong> {ntroHighlight.disclaimer}
+                <strong className="text-neutral-300">Technical Context Disclaimer:</strong> {agencyHighlight.disclaimer}
               </p>
             </div>
           </div>

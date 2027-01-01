@@ -2,7 +2,7 @@
 
 > **Program:** Goa Builds  
 > **Title:** Integrated Secure Data Erasure and Advanced File Recovery Tool  
-> **Organization:** National Technical Research Organisation (NTRO)  
+> **Organization:** National Security, Defense & Law Enforcement Agencies  
 > **Faculty Guide & Mentor:** Prof. Radheshyam Acholiya, Head of Department (HOD) CSE  
 > **Institution:** Chameli Devi Group of Institutions (CDGI)  
 > **Date:** September 2026  
@@ -28,16 +28,16 @@ During periodic project evaluations, the faculty advisory committee reviewed and
 │                        FACULTY MENTORSHIP VALIDATION GATES                             │
 │                                                                                        │
 │   Gate 1: Information Theory & Entropy Verification                                    │
-│   • Validated Shannon Entropy (H = -Σ p_i log2 p_i) and Chi-Square uniformity tests    │
-│   • Verified 5-level sector classification (Zeroed to Max Entropy)                     │
+│ • Validated Shannon Entropy (H = -Σ p_i log2 p_i) and Chi-Square uniformity tests    │
+│ • Verified 5-level sector classification (Zeroed to Max Entropy)                     │
 │                                                                                        │
 │   Gate 2: Storage Controller Mechanics & Wear-Leveling                                │
-│   • Evaluated NVMe Sanitize ASIC Block Erase & Crypto Erase controller commands        │
-│   • Confirmed firmware HPA / DCO detection to prevent hidden partition concealment     │
+│ • Evaluated NVMe Sanitize ASIC Block Erase & Crypto Erase controller commands        │
+│ • Confirmed firmware HPA / DCO detection to prevent hidden partition concealment     │
 │                                                                                        │
 │   Gate 3: Forensic Legal Standards & Evidence Law                                      │
-│   • Transitioned reporting from legacy IEA §65B to Bharatiya Sakshya Adhiniyam §63    │
-│   • Implemented append-only SHA-256 Merkle hash chain for immutable audit integrity    │
+│ • Transitioned reporting from legacy IEA §65B to Bharatiya Sakshya Adhiniyam §63    │
+│ • Implemented append-only SHA-256 Merkle hash chain for immutable audit integrity    │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -57,4 +57,4 @@ The faculty committee specifically guided Team eMitra in mapping the societal an
 ---
 
 ## 🏆 Recommendation for Evaluation
-The faculty advisory committee confirms that Team eMitra has demonstrated exceptional technical depth, systematic experimental methodology, and robust alignment with the operational requirements of the National Technical Research Organisation (NTRO).
+The faculty advisory committee confirms that Team eMitra has demonstrated exceptional technical depth, systematic experimental methodology, and robust alignment with the operational requirements of the National Security, Defense & Law Enforcement Agencies.

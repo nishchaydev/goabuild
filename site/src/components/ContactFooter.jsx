@@ -12,7 +12,7 @@ export function ContactFooter() {
           License: CC BY-NC-ND 4.0
         </p>
         <div className="p-4 rounded-lg bg-white/[0.02] border border-white/5 text-xs text-neutral-500 max-w-2xl mx-auto leading-relaxed">
-          Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+          Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by National Security, Defense & Law Enforcement Agencies, NIST, IEEE, CERT-In or STQC is implied.
           <br /><br />
           Last updated: {new Date().toLocaleDateString()}
         </div>

@@ -1,6 +1,6 @@
 # Void Vault — Validation Evidence Hub (Part C)
 
-This directory contains the **reproducible experimental evidence, verification protocols, and sanitized outputs** for **Void Vault**, supporting all claims presented to the Goa Builds evaluation panel (Goa Builds / NTRO).
+This directory contains the **reproducible experimental evidence, verification protocols, and sanitized outputs** for **Void Vault**, supporting all claims presented to the Goa Builds evaluation panel (Goa Builds).
 
 ## Traceability & Reproducibility Matrix
 

@@ -6,7 +6,7 @@ const GITHUB_BASE = "https://github.com/nishchaydev/goabuild/blob/main";
 
 const PS_CLAUSES = [
   {
-    clause: "NTRO-REQ-01",
+    clause: "National Security & Defense Agencies-REQ-01",
     title: "Secure Drive Erasure (Module 1)",
     features: "Direct I/O hardware controller overwriting, ATA Secure Erase, NVMe Sanitize, cryptographic erasure, HPA/DCO hidden sector zeroing.",
     standards: "17 Standards (NIST SP 800-88 R1, DoD 5220.22-M, CSEC)",
@@ -16,7 +16,7 @@ const PS_CLAUSES = [
     limitation: "Flash wear-leveling / over-provisioned spare blocks addressed via firmware ATA/NVMe Sanitize."
   },
   {
-    clause: "NTRO-REQ-02",
+    clause: "National Security & Defense Agencies-REQ-02",
     title: "Granular File & Folder Shredding (Module 2)",
     features: "Cluster slack zeroing, NTFS Alternate Data Streams (ADS) discovery & purge, Master File Table (MFT) record zeroing and timestamp randomization.",
     standards: "DoD 5220.22-M 7-Pass, BSI TL-03423",
@@ -26,7 +26,7 @@ const PS_CLAUSES = [
     limitation: "Operating system file lockouts strictly honored; elevation required for protected volumes."
   },
   {
-    clause: "NTRO-REQ-03",
+    clause: "National Security & Defense Agencies-REQ-03",
     title: "Deep Adversarial Carving & Recovery (Module 3)",
     features: "Bifragment Gap Carving (BGC) algorithm, SIMD-accelerated 256-bin Shannon entropy scoring, 9 structural AST validation parsers.",
     standards: "ISO/IEC 27037:2012, CFTT DSR-01",
@@ -36,7 +36,7 @@ const PS_CLAUSES = [
     limitation: "Heuristic fragment reassembly confidence scales with header-footer metadata completeness."
   },
   {
-    clause: "NTRO-REQ-04",
+    clause: "National Security & Defense Agencies-REQ-04",
     title: "Tamper-Resistant Cryptographic Audit Ledger",
     features: "Append-only SHA-256 hash chaining, session Merkle tree derivation, Ed25519 digital signing, BSA 2023 Sec 63 certificate generation.",
     standards: "BSA 2023 Section 63 Schedule, FIPS 180-4",
@@ -46,7 +46,7 @@ const PS_CLAUSES = [
     limitation: "Requires offline root verification bundle for independent judicial air-gap audits."
   },
   {
-    clause: "NTRO-REQ-05",
+    clause: "National Security & Defense Agencies-REQ-05",
     title: "Forensic Command Cockpit & Headless CLI",
     features: "Live disk telemetry, physical controller locking, boot-disk lockout interlock, dual-mode operation (Tauri v2 GUI + zero-dependency CLI).",
     standards: "STRIDE Threat Model, ISO 9241-11",
@@ -56,7 +56,7 @@ const PS_CLAUSES = [
     limitation: "Host OS must run in administrator context for raw physical device handle allocation."
   },
   {
-    clause: "NTRO-REQ-06",
+    clause: "National Security & Defense Agencies-REQ-06",
     title: "Automated Reproducibility & Test Harness",
     features: "152/152 automated verification test suite, 12 empirical test protocols (E01-E12), fault injection and mock disk corruption pipeline.",
     standards: "NIST CFTT Methodology, ISO/IEC 17025",
@@ -66,7 +66,7 @@ const PS_CLAUSES = [
     limitation: "Physical destructive hardware test execution isolated inside disposable virtual machine harness."
   },
   {
-    clause: "NTRO-REQ-07",
+    clause: "National Security & Defense Agencies-REQ-07",
     title: "High-Throughput I/O Performance & Scaling",
     features: "Unbuffered 128KB Win32 Direct I/O ring buffers, double-buffered asynchronous worker pool, <150MB memory footprint.",
     standards: "IEEE 2883-2022 Performance Spec",
@@ -76,7 +76,7 @@ const PS_CLAUSES = [
     limitation: "Bus-limited by underlying storage controller interface (SATA III 550MB/s vs NVMe Gen4 7000MB/s)."
   },
   {
-    clause: "NTRO-REQ-08",
+    clause: "National Security & Defense Agencies-REQ-08",
     title: "Anti-Forensics & Judicial Admissibility",
     features: "Closed-loop carve-back verification, 0 surviving markers guarantee, forensic admissibility documentation under Indian Evidence Law (BSA 2023).",
     standards: "Bharatiya Sakshya Adhiniyam 2023 Sec 63",
@@ -93,13 +93,13 @@ export function PSMatrixSection() {
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto mb-12">
         <span className="text-xs font-mono font-semibold tracking-widest text-orange-500 uppercase">
-          02 — NTRO REQUIREMENTS COMPLIANCE
+          02 — National Security & Defense Agencies REQUIREMENTS COMPLIANCE
         </span>
         <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3 mb-4 tracking-tight">
           Goa Builds Traceability Matrix
         </h2>
         <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-          Full 100% compliance mapping of every clause in National Technical Research Organisation (NTRO) Problem Statement Goa Builds to implementation modules, test evidence, and verification documentation.
+          Full 100% compliance mapping of every clause in National Security, Defense & Law Enforcement Agencies Problem Statement Goa Builds to implementation modules, test evidence, and verification documentation.
         </p>
       </div>
 

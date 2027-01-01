@@ -1,6 +1,6 @@
 # 🛡️ Goa Builds — Full Analysis & Solution Architecture
 
-> **National Technical Research Organisation (NTRO) • Goa Builds**  
+> **National Security, Defense & Law Enforcement Agencies • Goa Builds**  
 > **Theme: Blockchain & Cybersecurity | Category: Software**  
 > **Team Name: eMitra | Platform: Void Vault**
 
@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **Program** | **Goa Builds** |
 | **Problem Statement Title** | **Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization** |
-| **Organization / Ministry** | **National Technical Research Organisation (NTRO)** |
+| **Organization / Ministry** | **National Security, Defense & Law Enforcement Agencies** |
 | **Theme** | **Blockchain & Cybersecurity** |
 | **Category** | **Software** |
 

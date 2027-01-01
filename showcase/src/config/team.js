@@ -1,12 +1,12 @@
 /**
  * 12 — TEAM: The team behind Void Vault
- * Team eMitra — Goa Builds (Problem Statement Goa Builds / NTRO)
+ * Team eMitra — Goa Builds (Problem Statement Goa Builds)
  */
 
 export const teamConfig = {
   teamName: "Team eMitra",
   hackathonId: "Goa Builds",
-  organization: "National Technical Research Organisation (NTRO)",
+  organization: "National Security, Defense & Law Enforcement Agencies",
   members: [
     {
       name: "Nishchay",

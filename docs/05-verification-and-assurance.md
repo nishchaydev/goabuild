@@ -22,20 +22,20 @@ In digital forensics and data sanitization, an overwrite or wipe operation canno
 Physical Storage Media (Post-Sanitization)
                  │
                  ├──► Layer 1: Full Readback & Hash Verification (100% LBA Sweep)
-                 │    • Sector-by-sector pattern match
-                 │    • xxHash3 SIMD stream hashing & SHA-256 digest
+                 │ • Sector-by-sector pattern match
+                 │ • xxHash3 SIMD stream hashing & SHA-256 digest
                  │
                  ├──► Layer 2: Shannon Entropy & Chi-Square Uniformity Mapping
-                 │    • Computes H = -Σ p_i log2(p_i) per sector block
-                 │    • 5-Level sector classification (Zeroed to Max Entropy)
+                 │ • Computes H = -Σ p_i log2(p_i) per sector block
+                 │ • 5-Level sector classification (Zeroed to Max Entropy)
                  │
                  ├──► Layer 3: Stratified Statistical Sampling (High-Capacity Media)
-                 │    • Sample size formula: n = ln(1 - C) / ln(1 - p)
-                 │    • 99.999% statistical confidence with minimal time overhead
+                 │ • Sample size formula: n = ln(1 - C) / ln(1 - p)
+                 │ • 99.999% statistical confidence with minimal time overhead
                  │
                  └──► Layer 4: Self-Adversarial Deep Carving (The Ultimate Test)
-                      • Attacking its own wiped media using the internal BGC carver
-                      • Mathematical proof: Zero recoverable files/fragments = Verified Purge
+ • Attacking its own wiped media using the internal BGC carver
+ • Mathematical proof: Zero recoverable files/fragments = Verified Purge
 ```
 
 ---

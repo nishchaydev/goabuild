@@ -20,7 +20,7 @@ export default function Header({ onReplayBoot }) {
     { name: "Schematics", href: "#diagrams" },
     { name: "Research (52)", href: "#research" },
     { name: "Benchmarks", href: "#benchmarks" },
-    { name: "Govt & NTRO", href: "#impact" },
+    { name: "Govt & National Security & Defense Agencies", href: "#impact" },
     { name: "Repo Tree", href: "#resources" },
     { name: "Team", href: "#team" },
   ];
@@ -47,7 +47,7 @@ export default function Header({ onReplayBoot }) {
                 </span>
               </div>
               <span className="text-[10px] text-neutral-400 font-mono tracking-tight hidden sm:block">
-                NTRO • {siteConfig.hackathon.edition}
+                National Security & Defense Agencies • {siteConfig.hackathon.edition}
               </span>
             </div>
           </a>

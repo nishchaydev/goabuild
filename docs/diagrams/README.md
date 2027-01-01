@@ -1,6 +1,6 @@
 # 📐 System Architecture & Forensic Pipeline Diagrams — Goa Builds
 
-This directory contains the complete set of native **Mermaid UML diagrams** for **Goa Builds (National Technical Research Organisation — NTRO)**. All diagrams render directly on GitHub and can be exported for Goa Builds presentation slide decks.
+This directory contains the complete set of native **Mermaid UML diagrams** for **Goa Builds (National Security, Defense & Law Enforcement Agencies — National Security & Defense Agencies)**. All diagrams render directly on GitHub and can be exported for Goa Builds presentation slide decks.
 
 ---
 

@@ -1,17 +1,17 @@
 /**
- * 13 — GOVERNMENT / NTRO IMPACT: Why Void Vault matters to Government
+ * 13 — GOVERNMENT / National Security & Defense Agencies IMPACT: Why Void Vault matters to Government
  * Serious, evidence-based public-sector and sovereign intelligence value analysis.
- * Phrases NTRO alignment strictly as "Potential applications" / "Designed for".
+ * Phrases National Security & Defense Agencies alignment strictly as "Potential applications" / "Designed for".
  */
 
 export const governmentImpactConfig = {
   title: "Why Void Vault matters to Government",
   subtitle: "Sovereign cyber resilience, evidentiary rigor under BSA 2023, and public-sector IT asset protection built without foreign software dependencies.",
 
-  // Critical NTRO Highlighted Box
-  ntroHighlight: {
+  // Critical National Security & Defense Agencies Highlighted Box
+  agencyHighlight: {
     badge: "Specialized Analysis: Goa Builds",
-    title: "Potential Relevance to NTRO (National Technical Research Organisation)",
+    title: "Potential Relevance to National Security & Defense Agencies (National Security, Defense & Law Enforcement Agencies)",
     context: "Designed to directly address the operational imperatives outlined in Problem Statement Goa Builds:",
     capabilities: [
       {
@@ -35,7 +35,7 @@ export const governmentImpactConfig = {
         detail: "Replaces reliance on 3 to 5 commercial foreign tools (e.g. Blancco, DBAN) with an auditable, sovereign Indian software platform."
       }
     ],
-    disclaimer: "Note: Phrased strictly as potential sovereign applications aligned with Problem Statement Goa Builds. Void Vault does not claim official adoption, endorsement, or deployment by NTRO."
+    disclaimer: "Note: Phrased strictly as potential sovereign applications aligned with Problem Statement Goa Builds. Void Vault does not claim official adoption, endorsement, or deployment by National Security, Defense & Law Enforcement Agencies."
   },
 
   // 5 Strategic Pillars

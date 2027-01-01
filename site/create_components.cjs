@@ -18,7 +18,7 @@ export function Header() {
           </div>
           <span className="font-bold tracking-widest text-white uppercase text-sm">VOID VAULT</span>
           <div className="hidden lg:flex items-center ml-4 px-2.5 py-1 rounded-full bg-white/[0.03] border border-white/10">
-            <span className="text-[10px] font-mono text-cyan-400">Goa Builds (NTRO) • Team eMitra</span>
+            <span className="text-[10px] font-mono text-cyan-400">Goa Builds • Team eMitra</span>
           </div>
         </div>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-neutral-400">
@@ -59,7 +59,7 @@ export function Hero() {
       </div>
       <div className="relative z-10 flex flex-col items-center">
         <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-xs font-mono text-cyan-400">
-          <span>Goa Builds (NTRO) • Team eMitra (146878)</span>
+          <span>Goa Builds • Team eMitra (146878)</span>
         </div>
         <div className="relative mb-6">
           <div className="w-20 h-20 rounded-2xl bg-gradient-to-b from-[#0e1726] to-[#050911] border border-cyan-500/30 flex items-center justify-center shadow-2xl shadow-cyan-950/80 mx-auto">
@@ -466,7 +466,7 @@ export function ContactFooter() {
           License: CC BY-NC-ND 4.0
         </p>
         <div className="p-4 rounded-lg bg-white/[0.02] border border-white/5 text-xs text-neutral-500 max-w-2xl mx-auto leading-relaxed">
-          Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+          Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by National Security, Defense & Law Enforcement Agencies, NIST, IEEE, CERT-In or STQC is implied.
           <br /><br />
           Last updated: {new Date().toLocaleDateString()}
         </div>

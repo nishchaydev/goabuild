@@ -45,7 +45,7 @@ Digital forensics and IT asset disposition (ITAD) have historically been fragmen
 
 ### 1. Void Vault vs Blancco / BitRaser
 * **The Verification Problem:** When Blancco completes a 3-pass DoD wipe, it performs a simple readback pass verifying that sectors match the written pattern. However, this does not mathematically verify whether file carving tools can still reconstruct deleted data from slack space, unallocated clusters, or remapped flash blocks. Void Vault runs its own **Bifragment Gap Carving (BGC)** engine directly against the wiped drive to mathematically prove zero file reconstructibility.
-* **Sovereignty & Air-Gap Compliance:** Both Blancco and BitRaser utilize proprietary cloud-managed dongles and recurring per-erasure credit models. In sensitive SCIFs (Sensitive Compartmented Information Facilities) or air-gapped military deployments (NTRO, Indian Army, DRDO), outbound network connectivity is strictly forbidden. Void Vault is 100% self-contained with zero telemetry.
+* **Sovereignty & Air-Gap Compliance:** Both Blancco and BitRaser utilize proprietary cloud-managed dongles and recurring per-erasure credit models. In sensitive SCIFs (Sensitive Compartmented Information Facilities) or air-gapped military deployments (National Security & Defense Agencies, Indian Army, DRDO), outbound network connectivity is strictly forbidden. Void Vault is 100% self-contained with zero telemetry.
 * **Cost Avoidance:** Decommissioning 10,000 servers in a government datacenter costs over **₹1.5 Crores** in commercial licensing fees. Void Vault provides an indigenous, perpetual capability at **₹0 recurring royalty**.
 
 ### 2. Void Vault vs Autopsy / PhotoRec

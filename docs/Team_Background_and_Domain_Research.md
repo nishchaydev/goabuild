@@ -1,7 +1,7 @@
 # 👥 Team eMitra — Domain Research & Technical Background
 
 > **Program: Goa Builds**  
-> **Organization: National Technical Research Organisation (NTRO)**  
+> **Organization: National Security, Defense & Law Enforcement Agencies**  
 > **Team ID: 146878 | Team Name: eMitra**
 
 ---

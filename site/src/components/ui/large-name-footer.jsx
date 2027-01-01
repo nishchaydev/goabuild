@@ -50,7 +50,7 @@ export function LargeNameFooter() {
           </button>
 
           <p className="text-sm text-neutral-400 mt-3 max-w-[340px] leading-relaxed">
-            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for Goa Builds (NTRO).
+            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for Goa Builds.
           </p>
 
           <img

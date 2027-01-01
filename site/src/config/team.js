@@ -1,6 +1,6 @@
 /**
  * Team eMitra — Goa Builds
- * Program: Goa Builds / NTRO
+ * Program: Goa Builds
  * Team ID: 146878
  */
 
@@ -8,7 +8,7 @@ export const teamConfig = {
   teamName: "Team eMitra",
   teamId: "146878",
   hackathonId: "Goa Builds",
-  organization: "National Technical Research Organisation (NTRO)",
+  organization: "National Security, Defense & Law Enforcement Agencies",
   theme: "Blockchain & Cybersecurity",
   members: [
     {

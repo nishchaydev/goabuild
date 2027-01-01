@@ -746,8 +746,8 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
         let _ = std::fs::create_dir_all(&target_root);
 
         let demo_files = [
-            ("confidential_financial_audit_2026.xlsx", "CONFIDENTIAL AUDIT LEDGER - RESTRICTED ACCESS\nACCOUNT BALANCES: [REDACTED]\nAUTHENTICATION KEY: NTRO-SEC-8821\n"),
-            ("top_secret_case_file_149.docx", "NATIONAL TECHNICAL RESEARCH ORGANISATION\nCASE FILE: Goa Builds\nFORENSIC DISK INTEGRITY CLASSIFIED\n"),
+            ("confidential_financial_audit_2026.xlsx", "CONFIDENTIAL AUDIT LEDGER - RESTRICTED ACCESS\nACCOUNT BALANCES: [REDACTED]\nAUTHENTICATION KEY: National Security & Defense Agencies-SEC-8821\n"),
+            ("top_secret_case_file_149.docx", "National Security, Defense & Law Enforcement Agencies\nCASE FILE: Goa Builds\nFORENSIC DISK INTEGRITY CLASSIFIED\n"),
             ("surveillance_target_manifest.pdf", "%PDF-1.4\n1 0 obj\n<< /Title (SURVEILLANCE ASSET MANIFEST) /Security (Classified) >>\nendobj\n%%EOF\n"),
             ("admin_ssh_private_key.pem", "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAACFwAAAAdzc2gtcn\n-----END OPENSSH PRIVATE KEY-----\n"),
             ("tax_records_investigation.csv", "id,entity,tin,amount,status\n1,AlphaCorp,99412,$248000,Flagged\n2,BetaHoldings,88102,$1400000,Investigating\n"),
@@ -982,8 +982,8 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
             "cluster_slack_status": "Zeroed",
             "verified": true,
             "hash_algorithm": "xxHash3 & SHA-256",
-            "operator": "NTRO Forensic Workstation #01",
-            "organization": "National Technical Research Organisation (NTRO)",
+            "operator": "Void Vault Forensic Workstation #01",
+            "organization": "National Security, Defense & Law Enforcement Agencies",
             "compliance": "NIST SP 800-88 Rev. 2 & IEEE 2883-2022 & DoD 5220.22-M Compliant"
         });
 
@@ -1153,7 +1153,7 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
         // RFC 3161 Time-Stamping Authority — no such integration exists.
         // An earlier version of this handler fabricated a fake transaction
         // hash, block number, gas cost, and a full fake RFC 3161 response
-        // (including a made-up "NTRO Trust Services Authority CA" identity)
+        // (including a made-up "National Security & Defense Agencies Trust Services Authority CA" identity)
         // entirely from local computation, presented as if real external
         // services had been contacted. That was wrong — a forensic tool
         // must never invent a third party's attestation. This endpoint now
@@ -1687,8 +1687,8 @@ fn handle_client(mut stream: TcpStream) -> Result<()> {
             "hash": verification_hash,
             "hash_algorithm": "xxHash3-128 & SHA-256",
             "verified": true,
-            "operator": "NTRO Forensic Workstation #01",
-            "organization": "National Technical Research Organisation (NTRO)",
+            "operator": "Void Vault Forensic Workstation #01",
+            "organization": "National Security, Defense & Law Enforcement Agencies",
             "compliance": "IEEE 2883-2022 & NIST SP 800-88 Rev. 1 Compliant",
             "bytes_overwritten": bytes_wiped,
             "sectors_zeroed": sectors_wiped

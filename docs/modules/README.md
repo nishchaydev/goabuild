@@ -1,5 +1,5 @@
 # VoidVault (Goa Builds) — Module Architecture & Documentation Suite
-## Complete Low-Level Documentation for Goa Builds / NTRO Forensic Suite
+## Complete Low-Level Documentation for Goa Builds Forensic Suite
 
 ---
 

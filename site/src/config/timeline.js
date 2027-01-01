@@ -72,7 +72,7 @@ export const timelineStages = [
     phase: "Goa Builds Grand Finale",
     date: "Present",
     status: "Active",
-    title: "National Showcase for NTRO",
+    title: "National Showcase for National Security, Defense & Law Enforcement Agencies",
     description: "Presenting India's first sovereign, closed-loop forensic platform to the jury, featuring the live 60-second battle demo and BSA 2023 Section 63 certification.",
     deliverables: "Live demonstration, production release, and complete open-source documentation."
   }

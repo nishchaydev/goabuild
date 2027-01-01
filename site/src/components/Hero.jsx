@@ -50,7 +50,7 @@ export function Hero() {
             alt="Goa Builds"
             className="h-5 w-auto rounded-sm object-contain"
           />
-          <span>Goa Builds (NTRO) • Team eMitra (146878)</span>
+          <span>Goa Builds • Team eMitra (146878)</span>
         </motion.div>
 
         {/* Orbit Brand Emblem */}

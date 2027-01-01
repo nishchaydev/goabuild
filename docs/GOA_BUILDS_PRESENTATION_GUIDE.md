@@ -1,7 +1,7 @@
 # 🛡️ Official Goa Builds Presentation Guide & Pitch Playbook
 
 **Program:** Goa Builds  
-**Organization:** National Technical Research Organisation (NTRO)  
+**Organization:** National Security, Defense & Law Enforcement Agencies  
 **Title:** Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization  
 **Theme:** Blockchain & Cybersecurity | **Category:** Software  
 **Core Implementation:** Pure Rust 2021 (Native Win32 Low-Level System API)  
@@ -26,7 +26,7 @@
 
 ## 🎯 Evaluation Criteria & Scoring Strategy
 
-Evaluators from defense agencies like NTRO evaluate based on **four core pillars**:
+Evaluators from defense agencies like National Security & Defense Agencies evaluate based on **four core pillars**:
 1. **Implementation Authenticity (Not Vaporware):** Real bare-metal Rust code, Win32 direct kernel I/O, 27/27 automated unit/integration tests, and an automated 60-second Live Battle Demonstration.
 2. **Statutory Legal Compliance:** Native electronic certificate generation under **Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)** (replacing repealed Section 65B of the Indian Evidence Act).
 3. **Hardware Storage Edge Cases:** Solving flash wear-leveling and over-provisioned blocks behind the Flash Translation Layer (FTL) via NVMe/SSD TRIM IOCTLs.
@@ -57,7 +57,7 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 
 - **Slide Header:** Goa Builds: Integrated Secure Data Erasure & Advanced Forensic Recovery Tool
 - **Sub-Title:** *Enterprise Data Sanitization, Deep File Carving & Section 63 BSA 2023 Evidentiary Ledger*
-- **Organization:** National Technical Research Organisation (NTRO)
+- **Organization:** National Security, Defense & Law Enforcement Agencies
 - **Theme:** Blockchain & Cybersecurity | **Category:** Software
 - **Core Technology:** Rust 2021 · Win32 Low-Level System API · Groq LLaMA 3.3 70B · SHA-256 Merkle Ledger
 
@@ -126,7 +126,7 @@ Evaluators from defense agencies like NTRO evaluate based on **four core pillars
 
 - **Slide Header:** Sovereign Cyber Resilience: Strategic, Legal & Economic Impact
 
-#### 1. Strategic Defense Impact (NTRO & Armed Forces):
+#### 1. Strategic Defense Impact (National Security & Defense Agencies & Armed Forces):
 - **Zero Data Spill:** Decommissioned military drives cannot be recovered by foreign adversaries using Magnetic Force Microscopy (MFM) or deep carvers.
 - **Battlefield Evidence Triage:** Field operatives can extract deleted network captures (PCAP) and encrypted databases (SQLite) from captured hardware in minutes.
 - **Atmanirbhar Bharat:** 100% indigenous sovereign replacement for foreign commercial software (Blancco, EnCase, Magnet AXIOM).

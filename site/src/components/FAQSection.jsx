@@ -60,7 +60,7 @@ const FAQS = [
     a: "The tool compiles to a single native Rust binary with zero runtime dependencies. cargo-audit and cargo-deny are run against the advisory database. An SBOM in CycloneDX format is generated for each tagged build. The binary self-verifies its own SHA-256 hash at startup."
   },
   {
-    q: "What is the path from prototype to an NTRO pilot deployment?",
+    q: "What is the path from prototype to an National Security & Defense Agencies pilot deployment?",
     a: "The proposed roadmap targets STQC evaluation at 3–9 months, a CERT-In-empanelled security audit at 9–12 months, and a pilot deployment in a forensic science laboratory at 12–18 months. Each gate has defined entry criteria."
   }
 ];

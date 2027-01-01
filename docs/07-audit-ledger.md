@@ -46,4 +46,4 @@ The verification algorithm is deterministic: any third-party tool can recompute 
 To combat completely offline destruction of the entire ledger, Void Vault plans to implement an offline anchor bundle. This allows a finalized session's Merkle roots to be exported securely via USB to a connected machine. From there, the root hash will be submitted to the MeitY National Blockchain Framework (NBF), Vishvasya, or NBFLite, cementing the timestamp and integrity of the session into a decentralized public record.
 
 ---
-Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by National Security, Defense & Law Enforcement Agencies, NIST, IEEE, CERT-In or STQC is implied.

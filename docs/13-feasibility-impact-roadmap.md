@@ -38,9 +38,9 @@ Void Vault is engineered not merely as an academic competition proof-of-concept,
 │                                TRIPLE-PILLAR NATIONAL IMPACT                           │
 │                                                                                        │
 │   [ SOCIAL & JUSTICE IMPACT ]          [ ECONOMIC & SOVEREIGN ]    [ ENVIRONMENTAL ]   │
-│   • Accelerated Evidence Triage       • 100% Indigenous Atmanirbhar• Circular Hardware │
-│   • BSA 2023 Sec 63 Court Admissibility• ₹0 Recurring Foreign Royalties Reuse vs Shred│
-│   • Absolute Citizen Data Privacy     • Air-Gapped Intelligence Ops• E-Waste Reduction │
+│ • Accelerated Evidence Triage • 100% Indigenous Atmanirbhar• Circular Hardware │
+│ • BSA 2023 Sec 63 Court Admissibility• ₹0 Recurring Foreign Royalties Reuse vs Shred│
+│ • Absolute Citizen Data Privacy • Air-Gapped Intelligence Ops• E-Waste Reduction │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -55,7 +55,7 @@ Void Vault is engineered not merely as an academic competition proof-of-concept,
 ```mermaid
 timeline
     title Void Vault National Deployment & Certification Timeline
-    Phase 1 : Month 01 - 03 : NTRO & Defense SCIF Pilot Deployment
+    Phase 1 : Month 01 - 03 : National Security & Defense Agencies & Defense SCIF Pilot Deployment
             : Month 02 - 03 : STQC Lab Conformance Evaluation
     Phase 2 : Month 04 - 09 : 15+ State Police Cyber Crime Cell Rollout
             : Month 06 - 08 : CERT-In Empanelled Security Audit
@@ -66,7 +66,7 @@ timeline
 ```
 
 ### Phase 1: Intelligence & SCIF Pilot (Months 1–3)
-- Pilot deployment in controlled NTRO, Defense Cyber Agency (DCA), and Military Intelligence forensic laboratories.
+- Pilot deployment in controlled National Security & Defense Agencies, Defense Cyber Agency (DCA), and Military Intelligence forensic laboratories.
 - Formal evaluation against STQC (Standardisation Testing and Quality Certification) sanitization benchmarks.
 
 ### Phase 2: Law Enforcement & Banking Scale (Months 4–9)

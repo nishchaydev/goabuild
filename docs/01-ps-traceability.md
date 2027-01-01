@@ -4,12 +4,12 @@ version: "1.0.0"
 date: "2026-09-26"
 status: "Complete"
 program: "Goa Builds"
-organization: "NTRO"
+organization: "National Security & Defense Agencies"
 ---
 
 # 🎯 Goa Builds — Full Traceability Matrix
 
-This document provides a line-by-line verification mapping between the official **NTRO Problem Statement (Program: Goa Builds)** requirements and the actual **Void Vault codebase, tests, UI, and documentation**.
+This document provides a line-by-line verification mapping between the official **National Security & Defense Agencies Problem Statement (Program: Goa Builds)** requirements and the actual **Void Vault codebase, tests, UI, and documentation**.
 
 ---
 

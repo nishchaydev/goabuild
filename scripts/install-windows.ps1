@@ -1,5 +1,5 @@
 # Void Vault — Windows Hassle-Free Installer & Desktop Packager
-# Program: Goa Builds (NTRO)
+# Program: Goa Builds
 # Run in PowerShell (Administrator recommended for raw drive operations)
 
 param(

@@ -4,7 +4,7 @@
 ---
 
 ## 1. Overview & Chain of Custody Mandate
-In national defense, law enforcement, and regulated enterprise environments (GDPR, HIPAA, DoD, NTRO), sanitization records must be legally admissible in judicial proceedings and regulatory audits.
+In national defense, law enforcement, and regulated enterprise environments (GDPR, HIPAA, DoD, National Security & Defense Agencies), sanitization records must be legally admissible in judicial proceedings and regulatory audits.
 
 Module 5 (`ps149::report` & `ps149::forensic`) produces cryptographically verifiable, tamper-evident Sanitization Certificates and logs all operational events into an immutable **Merkle Directed Acyclic Graph (DAG)** ledger.
 

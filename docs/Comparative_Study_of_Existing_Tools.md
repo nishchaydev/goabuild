@@ -1,7 +1,7 @@
 # ⚔️ Comparative Study of Existing Tools — Void Vault vs Commercial & Open-Source Market
 
 > **Program: Goa Builds**  
-> **Organization: National Technical Research Organisation (NTRO)**  
+> **Organization: National Security, Defense & Law Enforcement Agencies**  
 > **Evaluation Reference Document**
 
 ---

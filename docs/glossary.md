@@ -39,4 +39,4 @@ This glossary standardizes the terminology used across all Void Vault documentat
 - **Wear-leveling:** An algorithm utilized by flash controllers to distribute P/E (Program/Erase) cycles evenly across memory blocks, obscuring direct logical-to-physical block mapping.
 
 ---
-Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by NTRO, NIST, IEEE, CERT-In or STQC is implied.
+Independent Goa Builds submission. Standards are referenced for alignment; no endorsement by National Security, Defense & Law Enforcement Agencies, NIST, IEEE, CERT-In or STQC is implied.

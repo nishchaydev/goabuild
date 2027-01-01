@@ -421,7 +421,7 @@ export default function ShredderPage() {
                 </div>
               </div>
               <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 tracking-wider">
-                NTRO SDelete
+                National Security & Defense Agencies SDelete
               </span>
             </div>
 

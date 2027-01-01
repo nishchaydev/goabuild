@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Program-Goa_Builds-0052CC?style=for-the-badge&logo=target&logoColor=white" />
-  <img src="https://img.shields.io/badge/NTRO-National_Technical_Research_Organisation-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Target-Defense_%26_Law_Enforcement-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
   <img src="https://img.shields.io/badge/Theme-Blockchain_%26_Cybersecurity-6B46C1?style=for-the-badge&logo=lock&logoColor=white" />
   <img src="https://img.shields.io/badge/Category-Software-2E7D32?style=for-the-badge" />
 </p>
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <b>Developed by Team eMitra (Team ID: 146878) for the National Technical Research Organisation (NTRO)</b>
+  <b>Developed by Team eMitra (Team ID: 146878) for the National Security, Defense & Law Enforcement Agencies</b>
 </p>
 
 ---
@@ -35,7 +35,7 @@
 
 | Section | Description | Direct Link |
 | :--- | :--- | :--- |
-| **Problem Statement** | NTRO requirements, scope, background, and deliverables | [📖 Read PS Scope](#-program-overview-goa-builds) |
+| **Problem Statement** | National Security & Defense Agencies requirements, scope, background, and deliverables | [📖 Read PS Scope](#-program-overview-goa-builds) |
 | **Core Innovations** | The 4 breakthrough capabilities that make Void Vault unique | [🔥 Read Innovations](#-the-4-breakthrough-innovations) |
 | **System Architecture** | Full visual schematics, low-level I/O, and data pipelines | [🏛️ View Architecture](#-architecture-blueprint) |
 | **Module Deep-Dives** | Complete engineering manuals for Modules 1 through 7 | [📚 Explore Modules](#-modular-subsystems-m1---m7) |
@@ -52,13 +52,13 @@
 | :--- | :--- |
 | **Program** | **Goa Builds** |
 | **Title** | **Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization** |
-| **Ministry / Organization** | **National Technical Research Organisation (NTRO)** |
-| **Department** | **National Technical Research Organisation (NTRO)** |
+| **Ministry / Organization** | **National Security, Defense & Law Enforcement Agencies** |
+| **Department** | **National Security, Defense & Law Enforcement Agencies** |
 | **Theme** | **Blockchain & Cybersecurity** |
 | **Category** | **Software** |
 
 ### 📖 The Operational Challenge
-Government defense agencies (NTRO, Armed Forces), intelligence units, and state cyber police laboratories face two opposing operational challenges:
+Government defense agencies (Defense, Intelligence & Armed Forces), intelligence units, and state cyber police laboratories face two opposing operational challenges:
 1. **Secure Media Sanitization:** Permanently destroying classified data and citizen records from decommissioned or repurposed storage devices to prevent adversary recovery.
 2. **Forensic Evidence Recovery:** Reconstructing and recovering deleted, corrupted, or anti-forensically concealed files during active investigations.
 
@@ -83,10 +83,10 @@ Unlike generic erasure scripts or basic file carvers, Void Vault introduces **fo
 │                        VOID VAULT DUAL-CAPABILITY ARCHITECTURE                         │
 │                                                                                        │
 │   [ DEFENSIVE SANITIZATION ]                             [ OFFENSIVE RECONSTRUCTION ]  │
-│   • 17 Global Wipe Standards                             • 20+ Magic Byte Signatures   │
-│   • NVMe Sanitize Block & Crypto                         • Bifragment Gap Carving      │
-│   • TCG OPAL 2.0 SED Hardware Revert                     • MFT & Journal Extraction    │
-│   • Smart Secure Wipe (~67 Seconds)                      • Confidence Scoring (0.0-1.0)│
+│ • 17 Global Wipe Standards • 20+ Magic Byte Signatures   │
+│ • NVMe Sanitize Block & Crypto • Bifragment Gap Carving      │
+│ • TCG OPAL 2.0 SED Hardware Revert • MFT & Journal Extraction    │
+│ • Smart Secure Wipe (~67 Seconds) • Confidence Scoring (0.0-1.0)│
 │                                      │                                                 │
 │                                      ▼                                                 │
 │             ┌──────────────────────────────────────────────────┐                       │
@@ -345,7 +345,7 @@ Void Vault is engineered to satisfy the strictest Indian and international stand
 
 **Team eMitra (Team ID: 146878)**  
 *Program: Goa Builds*  
-*Organization: National Technical Research Organisation (NTRO)*
+*Organization: National Security, Defense & Law Enforcement Agencies*
 
 ---
 

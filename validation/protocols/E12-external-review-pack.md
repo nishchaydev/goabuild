@@ -15,7 +15,7 @@ safety_classification: "Non-Destructive Documentation Review"
 > **HUMAN OPERATOR NOTE:** This protocol outlines the review package provided to external technical evaluators, judicial authorities, and STQC / CERT-In auditors.
 
 ## 1. Objective
-Provide a self-contained, offline-verifiable audit dossier containing cryptographic evidence, statutory mappings, and field-trial authorization checklists for NTRO evaluators.
+Provide a self-contained, offline-verifiable audit dossier containing cryptographic evidence, statutory mappings, and field-trial authorization checklists for National Security, Defense & Law Enforcement Agencies evaluators.
 
 ## 2. Reviewer Verification Pack Components
 1. **Unsigned BSA 2023 Section 63 Schedule Certificate:**

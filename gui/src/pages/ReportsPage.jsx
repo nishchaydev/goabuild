@@ -229,7 +229,7 @@ export default function ReportsPage() {
       hash: chain.merkle_root || "7a24587411b4203b3a8f33054d53227865eff50a661b99f1d58586c3d3c81df4",
       hash_algorithm: "SHA-256 Merkle Root & xxHash3-128",
       operator: "Digital Forensic Examiner #01",
-      organization: "National Technical Research Organisation (NTRO)",
+      organization: "National Security, Defense & Law Enforcement Agencies",
       compliance: "BSA 2023 §63 & IEEE 2883-2022 Mandate"
     });
     setBsaModalOpen(true);
@@ -284,7 +284,7 @@ function escapeHtml(str) {
             <div><span class="label">Standard:</span> ${escapeHtml(report.standard || report.type)}</div>
             <div><span class="label">Hash Algorithm:</span> ${escapeHtml(report.hash_algorithm || 'xxHash3-128')}</div>
             <div><span class="label">Readback Hash:</span> ${escapeHtml(report.hash)}</div>
-            <div><span class="label">Operator:</span> ${escapeHtml(report.operator || 'NTRO Station #01')}</div>
+            <div><span class="label">Operator:</span> ${escapeHtml(report.operator || 'National Security & Defense Agencies Station #01')}</div>
           </div>
         </body>
       </html>
@@ -314,11 +314,11 @@ CERTIFICATE FOR ADMISSIBILITY OF ELECTRONIC EVIDENCE
 PART A - CERTIFICATE BY THE PERSON IN LAWFUL CONTROL OF COMPUTER / STORAGE MEDIA
 1. Identifier/Serial of Device: ${selectedBsaReport.serial || '4C530000031222122494'}
 2. Media Description: ${selectedBsaReport.target || 'SanDisk Cruzer Force USB Storage'}
-3. Custody Timeline: Continuous lawful possession under NTRO Cyber Operations
+3. Custody Timeline: Continuous lawful possession under National Security & Defense Agencies Cyber Operations
 4. Operating Status: The storage medium was operating properly throughout the procedure.
 
 PART B - CERTIFICATE BY FORENSIC SCIENTIFIC EXAMINER
-1. Examiner Name & Station: ${selectedBsaReport.operator || 'Senior Digital Forensic Examiner (NTRO)'}
+1. Examiner Name & Station: ${selectedBsaReport.operator || 'Senior Digital Forensic Examiner '}
 2. Forensic Software: Void Vault Forensic Suite v1.2.0 (Goa Builds)
 3. Cryptographic Verification Hash: ${selectedBsaReport.hash || chain.merkle_root}
 4. Hash Algorithm: SHA-256 (FIPS 180-4) & xxHash3-128 Readback
@@ -755,7 +755,7 @@ Date: ${selectedBsaReport.date || new Date().toISOString()}
               {/* Official Seal / Government Header */}
               <div className="text-center border-b-2 border-[#111111] pb-4">
                 <p className="text-[10px] font-bold tracking-widest text-[#7b7b78] uppercase">
-                  Government of India • National Technical Research Organisation
+                  Government of India • National Security, Defense & Law Enforcement Agencies
                 </p>
                 <h1 className="text-lg font-bold text-[#111111] mt-1 tracking-tight">
                   CERTIFICATE UNDER SECTION 63 OF THE BHARATIYA SAKSHYA ADHINIYAM, 2023
@@ -764,7 +764,7 @@ Date: ${selectedBsaReport.date || new Date().toISOString()}
                   (Corresponding to Section 65B of the former Indian Evidence Act, 1872)
                 </p>
                 <p className="text-[10px] font-mono text-[#ff5600] font-semibold mt-1">
-                  CASE / AUDIT REF: {selectedBsaReport.id || 'VOIDVAULT-2026-NTRO'}
+                  CASE / AUDIT REF: {selectedBsaReport.id || 'VOIDVAULT-2026-National Security & Defense Agencies'}
                 </p>
               </div>
 
@@ -887,7 +887,7 @@ Date: ${selectedBsaReport.date || new Date().toISOString()}
                 <div className="pt-2 flex justify-between items-end border-t border-orange-200">
                   <div>
                     <p className="text-[10px] text-[#7b7b78]">Scientific Examiner Signature:</p>
-                    <p className="font-semibold text-xs mt-1 font-mono text-[#111111]">Sd/- [EXAMINER #01, NTRO CYBER FORENSICS]</p>
+                    <p className="font-semibold text-xs mt-1 font-mono text-[#111111]">Sd/- [EXAMINER #01, National Security & Defense Agencies CYBER FORENSICS]</p>
                   </div>
                   <div className="text-right font-mono text-[10px] text-[#7b7b78]">
                     Accreditation: ISO/IEC 17025 • FSL Certified

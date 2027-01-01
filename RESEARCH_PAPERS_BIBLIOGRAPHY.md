@@ -1,6 +1,6 @@
 # 📚 VOID VAULT: Comprehensive Research Bibliography (52 Papers)
 
-> **Supporting Problem Statement Goa Builds (NTRO)**  
+> **Supporting Problem Statement Goa Builds**  
 > **Integrated Secure Data Erasure and Advanced Forensic File Recovery Platform**  
 > **Team eMitra | Goa Builds**
 

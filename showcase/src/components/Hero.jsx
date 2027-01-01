@@ -61,11 +61,11 @@ export default function Hero() {
             className="h-5 w-auto rounded-sm object-contain"
           />
           <span className="text-[11px] sm:text-xs font-mono tracking-wider text-neutral-300 font-medium uppercase">
-            Goa Builds (NTRO)
+            Goa Builds
           </span>
           <span className="text-neutral-600 hidden sm:inline">•</span>
           <span className="text-[11px] sm:text-xs text-neutral-400 hidden sm:inline">
-            National Technical Research Organisation
+            National Security, Defense & Law Enforcement Agencies
           </span>
         </motion.div>
 

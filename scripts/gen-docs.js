@@ -115,7 +115,7 @@ evidence: \${evidence}
 write('docs/_ps/goa-builds-official.md', header('Goa Builds Official Text') + \`
 Official PS text pending team submission. Retrieval date: pending.
 Program: Goa Builds
-Organization: National Technical Research Organisation (NTRO)
+Organization: National Security, Defense & Law Enforcement Agencies
 Theme: Blockchain & Cybersecurity
 Category: Software
 \`);

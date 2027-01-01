@@ -2,7 +2,7 @@
 
 **Project Title:** Integrated Secure Data Erasure & Advanced File Recovery Tool for Digital Forensics and Data Sanitization  
 **Program:** Goa Builds  
-**Organization:** National Technical Research Organisation (NTRO)  
+**Organization:** National Security, Defense & Law Enforcement Agencies  
 **Theme:** Blockchain & Cybersecurity  
 **Core Implementation:** Rust 2021 (Native Win32 Low-Level Direct I/O — `CreateFileW` + `WriteFile` + `FlushFileBuffers`)  
 **Status:** **All Core Modules Implemented & 100% Verified (152/152 Tests Passing — 0 Failures)*** — *see footnote, this count has not been re-run/confirmed against a live `cargo test`, and other docs in this repo cite different totals (30/30, 78/78); reconcile with a real test run before quoting this number to an evaluator.*  
@@ -123,7 +123,7 @@ The **Goa Builds** tool is an enterprise- and defense-grade forensic utility bui
 ---
 
 ### 6. Module 6: Live Battle Demo Engine
-- Built specifically for Goa Builds & NTRO evaluation panels to prove capabilities in **60 seconds**:
+- Built specifically for Goa Builds & National Security & Defense Agencies evaluation panels to prove capabilities in **60 seconds**:
   1. **Phase 1 (Seeding):** Generates dummy classified defense files (`TOP_SECRET_OPERATION_CHAKRAVUHYA.pdf`, `SATELLITE_SURVEILLANCE_GEO.jpg`, `CIPHER_TELEMETRY_KEYS.zip`).
   2. **Phase 2 (Vulnerability):** Simulates standard Windows deletion / quick format (leaving raw clusters intact).
   3. **Phase 3 (Offense):** Runs the Carver $\to$ **100% file recovery demonstrated**.

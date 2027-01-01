@@ -213,7 +213,7 @@ export function BootSplash({ onDone, duration = 2800 }) {
         >
           <span className="text-orange-500">Goa Builds</span>
           <span className="mx-2 text-white/20">•</span>
-          <span>NTRO DEFENSE SPEC</span>
+          <span>National Security & Defense Agencies DEFENSE SPEC</span>
         </div>
 
         {/* Cockpit Status Pill & Dynamic Telemetry Log */}

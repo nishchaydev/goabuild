@@ -137,8 +137,8 @@ The backend exposes a structured JSON interface over `http://127.0.0.1:5001`:
  │                   ▼                                     ▼                  │
  │  ┌──────────────────────────────────────────────────────────────────────┐  │
  │  │                      PHYSICAL STORAGE CONTROLLER                     │  │
- │  │  • NVMe 1.4 Sanitize (Block/Crypto)  • ATA-8 ACS-2 Secure Erase Unit │  │
- │  │  • TCG Opal 2.0 Security Subsystem   • Host Protected Area (HPA/DCO) │  │
+ │  │ • NVMe 1.4 Sanitize (Block/Crypto) • ATA-8 ACS-2 Secure Erase Unit │  │
+ │  │ • TCG Opal 2.0 Security Subsystem • Host Protected Area (HPA/DCO) │  │
  │  └──────────────────────────────────────────────────────────────────────┘  │
  └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -660,6 +660,6 @@ Void Vault provides a centralized hardware/OS write-protection policy switch:
 ```
   =============================================================================
   Void Vault Technical Specification • Developed for Goa Builds
-  National Technical Research Organisation • 2026
+  National Security, Defense & Law Enforcement Agencies • 2026
   =============================================================================
 ```

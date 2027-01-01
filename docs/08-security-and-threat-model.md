@@ -10,7 +10,7 @@ evidence: ["ps149/src/safety/confirmation.rs", "ps149/src/safety/ssd_guard.rs", 
 # 🛡️ Security Architecture & STRIDE Threat Model
 
 ## Executive Summary
-Void Vault is engineered for high-threat national security environments (NTRO SCIFs, Armed Forces, Defense Laboratories, and State Cyber Crime Cells). In these deployments, the tool itself must be resilient against adversarial tampering, accidental operator error, insider threats, and supply-chain attacks.
+Void Vault is engineered for high-threat national security environments (National Security & Defense Agencies SCIFs, Armed Forces, Defense Laboratories, and State Cyber Crime Cells). In these deployments, the tool itself must be resilient against adversarial tampering, accidental operator error, insider threats, and supply-chain attacks.
 
 ---
 

@@ -1,10 +1,10 @@
 # ⚡ Performance Architecture & Estimation Report — Deliverable #10
-## NTRO Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
-### National Technical Research Organisation (NTRO) — Theme: Blockchain & Cybersecurity
+## National Security & Defense Agencies Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
+### National Security, Defense & Law Enforcement Agencies — Theme: Blockchain & Cybersecurity
 
 ---
 
-**Document Identifier:** NTRO-PS149-DELIV-10-PERFEVAL
+**Document Identifier:** National Security & Defense Agencies-PS149-DELIV-10-PERFEVAL
 **Version:** 2.0.0 (Corrected — see Methodology Notice)
 **Security Classification:** RESTRICTED / OFFICIAL BENCHMARK & SYSTEM EVALUATION
 **Target System:** Void Vault (`ps149`) — Multi-Platform Forensic Core (Rust 2021)
@@ -262,7 +262,7 @@ run.
 ---
 **Submitted By:** Goa Builds Student Team (Problem Statement ID Goa Builds)
 **Project:** Void Vault — Forensic Computing & Erasure Suite
-**Problem Statement Ministry / Agency:** National Technical Research Organisation (NTRO)
+**Problem Statement Ministry / Agency:** National Security, Defense & Law Enforcement Agencies
 **Submission Status:** Architecture documented and verified against source; empirical
 benchmarking is an open item (see §4) — do not present §1–§3 figures as measured results.
 **Last Revised:** 2026-09-09

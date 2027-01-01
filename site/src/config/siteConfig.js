@@ -15,7 +15,7 @@ export const siteConfig = {
     name: "Goa Builds",
     edition: "Goa Builds",
     problemId: "Goa Builds",
-    organization: "National Technical Research Organisation (NTRO)",
+    organization: "National Security, Defense & Law Enforcement Agencies",
     theme: "Blockchain & Cybersecurity",
     category: "Software",
     teamName: "Team eMitra",

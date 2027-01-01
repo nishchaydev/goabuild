@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # ==============================================================================
 # Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
-# Goa Builds - NTRO (National Technical Research Organisation)
+# Goa Builds (National Security, Defense & Law Enforcement Agencies)
 # ==============================================================================
 
 FROM rust:1.80-slim-bookworm AS base

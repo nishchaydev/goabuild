@@ -152,7 +152,7 @@ export default function Dashboard() {
         )}
 
 
-        {/* 3 Core NTRO Modules Presentation */}
+        {/* 3 Core National Security & Defense Agencies Modules Presentation */}
         <div className="mb-8">
           <h2 className="text-sm font-semibold text-[#7b7b78] uppercase tracking-wider mb-4">
             Void Vault • Integrated Forensic Architecture

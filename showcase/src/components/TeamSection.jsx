@@ -20,7 +20,7 @@ export default function TeamSection() {
             The Team Behind Void Vault
           </h2>
           <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-            Representing Goa Builds for Problem Statement Goa Builds (NTRO). Specializing in low-level systems programming, adversarial file carving, and judicial cryptographic audit trails.
+            Representing Goa Builds for Problem Statement Goa Builds. Specializing in low-level systems programming, adversarial file carving, and judicial cryptographic audit trails.
           </p>
         </div>
 

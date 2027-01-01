@@ -22,7 +22,7 @@ export default function JudgeQuickAccess() {
     { id: "diagrams", label: "Technical Schematics", icon: "Cpu" },
     { id: "research", label: "52 Research Papers", icon: "BookOpen" },
     { id: "benchmarks", label: "Physical Benchmarks", icon: "Sparkles" },
-    { id: "impact", label: "Govt & NTRO Value", icon: "ShieldAlert" },
+    { id: "impact", label: "Govt & National Security & Defense Agencies Value", icon: "ShieldAlert" },
     { id: "resources", label: "Full Repo Link Tree", icon: "FolderGit2" },
     { id: "team", label: "Team eMitra", icon: "Users" }
   ];
@@ -66,7 +66,7 @@ export default function JudgeQuickAccess() {
           </div>
 
           <div className="mt-3 pt-2.5 border-t border-white/[0.08] text-[10px] font-mono text-neutral-400 text-center">
-            QR Quick Access • Goa Builds (NTRO)
+            QR Quick Access • Goa Builds
           </div>
         </div>
       )}

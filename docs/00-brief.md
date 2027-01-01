@@ -4,14 +4,14 @@ version: "1.0.0"
 date: "2026-09-26"
 status: "Production Ready"
 program: "Goa Builds"
-organization: "National Technical Research Organisation (NTRO)"
+organization: "National Security, Defense & Law Enforcement Agencies"
 theme: "Blockchain & Cybersecurity"
 ---
 
 # 🛡️ Project Executive Brief — Void Vault
 
 ## 1. Problem Statement Context
-Government defense organizations, national intelligence agencies (NTRO), forensic laboratories, and enterprise data centers frequently require certified, verified data destruction for decommissioned or repurposed digital storage media. 
+Government defense organizations, national intelligence agencies , forensic laboratories, and enterprise data centers frequently require certified, verified data destruction for decommissioned or repurposed digital storage media. 
 
 Simultaneously, law enforcement and forensic investigators require advanced data recovery and deep file carving capabilities to retrieve deleted or concealed digital evidence from formatted, damaged, or seized storage media.
 

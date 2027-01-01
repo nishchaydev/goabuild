@@ -44,8 +44,8 @@ Historically, practitioners have relied on **disparate, single-purpose commercia
  │             ▼                                               ▼ Artifacts    │
  │    ┌─────────────────────────────────────────────────────────────────┐     │
  │    │                 MODULE 4: BLOCKCHAIN AUDIT LEDGER               │     │
- │    │    • SHA-256 Merkle Hash Chain  • BSA 2023 Section 63 Cert      │     │
- │    │    • ISO/IEC 27037 Custody Logs • Tamper-Proof Electronic Seal  │     │
+ │    │ • SHA-256 Merkle Hash Chain • BSA 2023 Section 63 Cert      │     │
+ │    │ • ISO/IEC 27037 Custody Logs • Tamper-Proof Electronic Seal  │     │
  │    └─────────────────────────────────────────────────────────────────┘     │
  └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -280,9 +280,9 @@ Void Vault triggers controller-native hardware purge routines:
  │                                                                            │
  │  VOID VAULT HARDWARE PURGE (DSM TRIM / NVMe Sanitize):                     │
  │  IOCTL DSM TRIM ──────────────> SSD Controller ──> Discharges ALL Blocks   │
- │                                                   • Active Blocks          │
- │                                                   • Overprovisioned Blocks │
- │                                                   • Wear-Leveling Pools    │
+ │ • Active Blocks          │
+ │ • Overprovisioned Blocks │
+ │ • Wear-Leveling Pools    │
  └────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -758,7 +758,7 @@ Launch the embedded local REST daemon for integration with the GUI or remote aut
 
 ```
   =============================================================================
-  Void Vault (Goa Builds) — Developed for the National Technical Research Organisation
-  All Rights Reserved • Digital Forensics & Data Sanitization Suite • NTRO 2026
+  Void Vault (Goa Builds) — Developed for the National Security, Defense & Law Enforcement Agencies
+  All Rights Reserved • Digital Forensics & Data Sanitization Suite • National Security & Defense Agencies 2026
   =============================================================================
 ```

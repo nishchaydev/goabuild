@@ -35,7 +35,7 @@ pub fn print_banner() {
     println!(
         "  {}  {:<44}  {}",
         "║".bright_cyan(),
-        "National Technical Research Organisation".dimmed(),
+        "National Security, Defense & Law Enforcement Agencies".dimmed(),
         "║".bright_cyan()
     );
     println!(

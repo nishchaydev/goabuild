@@ -9,7 +9,7 @@
   "hash": "0000000000000000000000000000000000000000000000000000000000000000",
   "hash_algorithm": "xxHash3-128 & SHA-256",
   "verified": true,
-  "operator": "NTRO Forensic Workstation #01",
-  "organization": "National Technical Research Organisation (NTRO)",
+  "operator": "Void Vault Forensic Workstation #01",
+  "organization": "National Security, Defense & Law Enforcement Agencies",
   "compliance": "IEEE 2883-2022 & NIST SP 800-88 Rev. 1 Compliant"
 }

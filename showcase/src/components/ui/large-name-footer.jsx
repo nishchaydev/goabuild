@@ -33,7 +33,7 @@ export function LargeNameFooter() {
           </a>
 
           <p className="text-sm text-neutral-400 mt-3 max-w-[340px] leading-relaxed">
-            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for Goa Builds (NTRO).
+            Hardware-Enforced Cryptographic Data Neutralization & Closed-Loop Forensic Verification. Built for Goa Builds.
           </p>
 
           <img
@@ -139,7 +139,7 @@ export function LargeNameFooter() {
               <li><a href="#diagrams" className="text-neutral-400 hover:text-white transition-colors">Schematics</a></li>
               <li><a href="#research" className="text-neutral-400 hover:text-white transition-colors">Research (52 Papers)</a></li>
               <li><a href="#benchmarks" className="text-neutral-400 hover:text-white transition-colors">Benchmarks</a></li>
-              <li><a href="#impact" className="text-neutral-400 hover:text-white transition-colors">Govt & NTRO Impact</a></li>
+              <li><a href="#impact" className="text-neutral-400 hover:text-white transition-colors">Govt & National Security & Defense Agencies Impact</a></li>
             </ul>
           </div>
 

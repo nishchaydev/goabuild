@@ -1,6 +1,6 @@
 # 🔬 VOID VAULT Research & Academic Compendium
 
-> **Goa Builds | Problem Statement 149 (NTRO)**  
+> **Goa Builds | Problem Statement 149 **  
 > **Repository of Peer-Reviewed Literature, Threat Models & Architectural Proofs**
 
 ---

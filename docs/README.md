@@ -6,11 +6,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Program-Goa_Builds-0052CC?style=for-the-badge&logo=target&logoColor=white" />
-  <img src="https://img.shields.io/badge/NTRO-National_Technical_Research_Organisation-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Target-Defense_%26_Law_Enforcement-D9381E?style=for-the-badge&logo=shield&logoColor=white" />
   <img src="https://img.shields.io/badge/Theme-Blockchain_%26_Cybersecurity-6B46C1?style=for-the-badge&logo=lock&logoColor=white" />
 </p>
 
-> **National Technical Research Organisation (NTRO) • Goa Builds**  
+> **National Security, Defense & Law Enforcement Agencies • Goa Builds**  
 > **Program: Goa Builds**  
 > **Theme: Blockchain & Cybersecurity | Category: Software**  
 > **Platform: Void Vault | Team: eMitra (ID: 146878)**
@@ -98,6 +98,8 @@ Formally compiled documents referenced on Slide 6 of the national presentation d
 - [📄 50+ Research Papers Bibliography (PDF)](./50_Research_Papers_Bibliography.pdf) • [Markdown View](./RESEARCH_PAPERS_BIBLIOGRAPHY.md)
 - [📝 Technical Specification & User Manual (DOCX)](./Technical_Specification_and_User_Manual.docx) • [Tech Spec MD](./TECHNICAL_SPECIFICATION.md) • [User Manual MD](./USER_MANUAL.md)
 - [📝 Comparative Study of Existing Tools (DOCX)](./Comparative_Study_of_Existing_Tools.docx) • [Markdown View](./Comparative_Study_of_Existing_Tools.md)
+- [📄 Mentor Interview & Expert Discussion Notes (PDF)](./Expert_Discussion_Notes.pdf) • [Markdown View](./Expert_Discussion_Notes.md)
+- [📄 Faculty Guidance Summary (PDF)](./Faculty_Guidance_Summary.pdf) • [Markdown View](./Faculty_Guidance_Summary.md)
 
 ---
 

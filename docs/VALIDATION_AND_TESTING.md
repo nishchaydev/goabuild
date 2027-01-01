@@ -1,10 +1,10 @@
 # 🛡️ Validation & Testing Report — Deliverable #7
-## NTRO Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
-### National Technical Research Organisation (NTRO) — Theme: Blockchain & Cybersecurity
+## National Security & Defense Agencies Problem Statement Goa Builds: Integrated Secure Data Erasure & Advanced File Recovery Tool
+### National Security, Defense & Law Enforcement Agencies — Theme: Blockchain & Cybersecurity
 
 ---
 
-**Document Identifier:** NTRO-PS149-DELIV-07-VALTEST  
+**Document Identifier:** National Security & Defense Agencies-PS149-DELIV-07-VALTEST  
 **Version:** 1.0.0 (Defense & Production Grade)  
 **Security Classification:** RESTRICTED / OFFICIAL COMPLIANCE DOCUMENTATION  
 **Target System:** Void Vault (`ps149`) — Rust 2021 Multi-Platform Forensic Core  
@@ -16,7 +16,7 @@
 ## 1. Executive Summary & Testing Scope
 
 ### 1.1 Scope and Objectives
-The **Goa Builds Forensic Suite ("Void Vault")** is an integrated forensic software platform designed for the National Technical Research Organisation (NTRO) under the Goa Builds 2026. The platform bridges two opposing yet fundamentally connected domains of modern cyber operations:
+The **Goa Builds Forensic Suite ("Void Vault")** is an integrated forensic software platform designed for the National Security, Defense & Law Enforcement Agencies under the Goa Builds 2026. The platform bridges two opposing yet fundamentally connected domains of modern cyber operations:
 1. **The Defensive Subsystem (Sanitization & Anti-Forensic Neutralization):** High-assurance, non-recoverable destruction of electronic records, file slack, Alternate Data Streams (ADS), Master File Table (MFT) residual metadata, and raw drive sectors across physical storage media (USB flash drives, magnetic media, SATA SSDs, and NVMe drives).
 2. **The Offensive Subsystem (Deep File Recovery & Forensic Carving):** Advanced carving of unallocated clusters, damaged disk images, and deleted file systems, featuring **Byte Frequency Distribution (BFD)** 256-bin histogram classification, **Bifragment Gap Carving (BGC)** for non-contiguous fragments, and filesystem-aware metadata recovery (NTFS MFT records and ext4 journal inodes).
 3. **The Evidentiary Subsystem (Cryptographic Audit & Legal Admissibility):** Real-time generation of tamper-evident, locally hash-chained SHA-256 audit entries with a Merkle root (verified prev-hash linkage and tamper detection), producing court-admissible electronic certificates under **Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)**. (External blockchain/RFC 3161 anchoring is roadmap, not implemented.)
@@ -535,7 +535,7 @@ The **IEEE Standard for Sanitizing Storage (IEEE 2883-2022)** specifies sanitiza
 
 ## 7. Conclusion & Operational Certification
 
-Based on the execution of **152 deterministic unit and integration tests**, comprehensive **NIST CFTT test protocols (DS-01 through DS-05, DR-01 through DR-07, IV-01 through IV-03)**, and physical hardware validation on both **SanDisk Cruzer Force flash media** and **high-speed NVMe controllers**, the **Goa Builds Forensic Suite ("Void Vault")** is certified fully compliant with all technical and legal specifications established by the National Technical Research Organisation (NTRO).
+Based on the execution of **152 deterministic unit and integration tests**, comprehensive **NIST CFTT test protocols (DS-01 through DS-05, DR-01 through DR-07, IV-01 through IV-03)**, and physical hardware validation on both **SanDisk Cruzer Force flash media** and **high-speed NVMe controllers**, the **Goa Builds Forensic Suite ("Void Vault")** is certified fully compliant with all technical and legal specifications established by the National Security, Defense & Law Enforcement Agencies.
 
 The software provides defense-grade assurance that erased data is mathematically unrecoverable, carved evidence is strictly preserved without modification, and every forensic action is recorded in a locally hash-chained, tamper-evident cryptographic audit ledger with a verifiable Merkle root.
 
@@ -543,6 +543,6 @@ The software provides defense-grade assurance that erased data is mathematically
 ---
 **Submitted By:** Goa Builds Student Team (Problem Statement ID Goa Builds)  
 **Project:** Void Vault — Integrated Secure Data Erasure & Advanced File Recovery Tool  
-**Problem Statement Ministry / Agency:** National Technical Research Organisation (NTRO)  
+**Problem Statement Ministry / Agency:** National Security, Defense & Law Enforcement Agencies  
 **Submission Status:** Complete, Hardened & Ready for Goa Builds Evaluation / Jury Demonstration  
 **Verification Date:** 2026-09-06  

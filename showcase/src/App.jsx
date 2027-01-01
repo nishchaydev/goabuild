@@ -99,7 +99,7 @@ export default function App() {
       {/* 12 — Team eMitra Roster */}
       <TeamSection />
 
-      {/* 13 — Government & NTRO Defense Impact */}
+      {/* 13 — Government & National Security & Defense Agencies Defense Impact */}
       <GovernmentImpact />
 
       {/* 14 — Benefits Breakdown */}

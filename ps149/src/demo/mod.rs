@@ -1,6 +1,6 @@
 /// ⚔️ Automated "Live Battle" Demonstration Engine
 ///
-/// Designed specifically for Goa Builds & NTRO Evaluation Panels:
+/// Designed specifically for Goa Builds & National Security & Defense Agencies Evaluation Panels:
 /// Demonstrates the entire forensic lifecycle in a controlled, dramatic,
 /// and scientifically verifiable 60-second live demonstration:
 ///
@@ -37,7 +37,7 @@ pub fn run_live_battle_interactive(groq: &Option<GroqClient>) -> Result<()> {
     println!(
         "  {}  {}  {}",
         "║".bright_cyan(),
-        "NTRO Technical Evaluation & Verification Demo".dimmed(),
+        "National Security & Defense Agencies Technical Evaluation & Verification Demo".dimmed(),
         "          ║".bright_cyan()
     );
     println!(
@@ -296,7 +296,7 @@ fn run_virtual_container_battle(groq: &Option<GroqClient>) -> Result<()> {
     let _ = chain.add_event(
         AuditEventType::Verification,
         "Virtual_Evidence_Container_64MB",
-        "GoaBuilds_NTRO_Panel_Auditor",
+        "GoaBuilds_Panel_Auditor",
         "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "Live Battle Demo: 3 files seeded -> 3 recovered pre-wipe -> 0 recovered post-wipe",
         Some(0.0),
@@ -305,7 +305,7 @@ fn run_virtual_container_battle(groq: &Option<GroqClient>) -> Result<()> {
     let bsa_cert = blockchain::generate_bsa_certificate(
         "Live Battle Forensic Validation Test",
         "Virtual Storage Container (64 MB)",
-        "NTRO-EVIDENCE-DEMO-001",
+        "National Security & Defense Agencies-EVIDENCE-DEMO-001",
         "Smart Secure Wipe (Goa Builds Dual-Engine)",
         "Initial: 3 unallocated files",
         "Final: 0 residual artifacts (100% Purged)",
