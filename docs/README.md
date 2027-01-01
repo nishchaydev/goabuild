@@ -100,6 +100,11 @@ Formally compiled documents referenced on Slide 6 of the national presentation d
 - [📝 Comparative Study of Existing Tools (DOCX)](./Comparative_Study_of_Existing_Tools.docx) • [Markdown View](./Comparative_Study_of_Existing_Tools.md)
 - [📄 Mentor Interview & Expert Discussion Notes (PDF)](./Expert_Discussion_Notes.pdf) • [Markdown View](./Expert_Discussion_Notes.md)
 - [📄 Faculty Guidance Summary (PDF)](./Faculty_Guidance_Summary.pdf) • [Markdown View](./Faculty_Guidance_Summary.md)
+- [📄 Project Progress (PDF)](./Project_Progress.pdf) • [Changelog](../CHANGELOG.md)
+- [📄 System Architecture (PDF)](./System_Architecture.pdf) • [Markdown View](./02-architecture.md)
+- [📄 Screenshots & Demonstration (PDF)](./Screenshots_and_Demonstration.pdf) • [Screenshots Folder](../assets/screenshots/)
+- [📄 Test Results & Device Eval (PDF)](./Test_Results_and_Device_Eval.pdf) • [Markdown View](./PERFORMANCE_EVALUATION_REPORT.md)
+- [📄 Validation & Testing Report (PDF)](./Validation_and_Testing_Report.pdf) • [Markdown View](./VALIDATION_AND_TESTING.md)
 
 ---
 
